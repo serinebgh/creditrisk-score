@@ -46,7 +46,7 @@ def plot_feature_importance(df_importance: pd.DataFrame, top_n: int = 15, out_pa
     plt.figure(figsize=(8, 6))
     plt.barh(top["feature"], top["importance"], color="#4a7c3f")
     plt.xlabel("Importance")
-    plt.title("AgriMatch Score — Importance des variables (Random Forest)")
+    plt.title("CreditRisk Score — Importance des variables (Random Forest)")
     plt.tight_layout()
     plt.savefig(out_path, dpi=150)
     plt.close()

@@ -1,4 +1,4 @@
-"""Pipeline de feature engineering pour AgriMatch Score.
+"""Pipeline de feature engineering pour CreditRisk Score.
 
 Construit les features dérivées métier, encode les variables catégorielles
 et assemble un ColumnTransformer scikit-learn réutilisable en entraînement
@@ -10,39 +10,40 @@ from sklearn.compose import ColumnTransformer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-TARGET_COL = "transmission_reussie"
+TARGET_COL = "remboursement_reussi"
 
 RAW_NUMERIC_COLS = [
-    "experience_annees",
-    "surface_visee_ha",
-    "budget_disponible_keur",
-    "motivation_score",
-    "adequation_production",
+    "anciennete_emploi_annees",
+    "montant_pret_keur",
+    "revenu_mensuel_eur",
+    "qualite_dossier_score",
+    "adequation_revenu_credit",
 ]
-RAW_CATEGORICAL_COLS = ["formation", "production_visee", "disponibilite", "region"]
+RAW_CATEGORICAL_COLS = ["niveau_etude", "type_credit", "situation_emploi", "region"]
 
 DERIVED_NUMERIC_COLS = [
-    "ratio_experience_surface",
-    "ratio_budget_surface",
-    "score_adequation_globale",
+    "ratio_anciennete_montant",
+    "taux_endettement",
+    "score_solvabilite_globale",
 ]
 
 ALL_NUMERIC_COLS = RAW_NUMERIC_COLS + DERIVED_NUMERIC_COLS
 
-DISPO_WEIGHT = {"immédiate": 1.0, "sous 6 mois": 0.7, "sous 1 an": 0.4, "différée": 0.1}
+SITUATION_WEIGHT = {"CDI": 1.0, "indépendant": 0.6, "CDD": 0.4, "sans emploi": 0.1}
 
 
 def add_derived_features(df: pd.DataFrame) -> pd.DataFrame:
     """Ajoute les features dérivées métier au dataframe (copie, non destructif)."""
     out = df.copy()
 
-    out["ratio_experience_surface"] = out["experience_annees"] / (out["surface_visee_ha"] + 1)
+    out["ratio_anciennete_montant"] = out["anciennete_emploi_annees"] / (out["montant_pret_keur"] + 1)
 
-    out["ratio_budget_surface"] = out["budget_disponible_keur"] / (out["surface_visee_ha"] * 4 + 1)
+    # capacité de remboursement : revenu annuel rapporté au montant du prêt
+    out["taux_endettement"] = (out["revenu_mensuel_eur"] * 12) / (out["montant_pret_keur"] * 1000 + 1)
 
-    dispo_weight = out["disponibilite"].map(DISPO_WEIGHT).fillna(0.1)
-    out["score_adequation_globale"] = (
-        0.5 * out["adequation_production"] + 0.3 * dispo_weight + 0.2 * out["motivation_score"]
+    situation_weight = out["situation_emploi"].map(SITUATION_WEIGHT).fillna(0.1)
+    out["score_solvabilite_globale"] = (
+        0.5 * out["adequation_revenu_credit"] + 0.3 * situation_weight + 0.2 * out["qualite_dossier_score"]
     )
 
     return out

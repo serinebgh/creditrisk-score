@@ -1,14 +1,14 @@
 """Logique de scoring + recommandation textuelle à base de règles (pas de LLM).
 
-Fournit une fonction unique `score_candidature` réutilisée par l'app
-Streamlit et exploitable en CLI/tests, qui retourne le score, les facteurs
-explicatifs principaux et une recommandation générée par des règles simples.
+Fournit une fonction unique `score_credit` réutilisée par l'app Streamlit et
+exploitable en CLI/tests, qui retourne le score, les facteurs explicatifs
+principaux et une recommandation générée par des règles simples.
 """
 import joblib
 import numpy as np
 import pandas as pd
 
-from src.features import DISPO_WEIGHT, add_derived_features, get_feature_columns
+from src.features import SITUATION_WEIGHT, add_derived_features, get_feature_columns
 
 MODEL_PATH = "models/best_model.joblib"
 
@@ -28,35 +28,37 @@ def _top_factors(profile: dict, n: int = 3) -> list:
     précis, par règles simples calquées sur la logique de génération."""
     factors = []
 
-    exp = profile["experience_annees"]
-    factors.append(("Expérience agricole", exp / 20.0, f"{exp:.1f} ans d'expérience"))
+    anciennete = profile["anciennete_emploi_annees"]
+    factors.append(("Ancienneté professionnelle", anciennete / 20.0, f"{anciennete:.1f} ans d'ancienneté"))
 
-    adequation = profile["adequation_production"]
+    adequation = profile["adequation_revenu_credit"]
     factors.append((
-        "Adéquation formation / production",
+        "Adéquation profil / capacité de remboursement",
         adequation,
         f"score d'adéquation {adequation:.2f}",
     ))
 
-    dispo_w = DISPO_WEIGHT.get(profile["disponibilite"], 0.1)
+    situation_w = SITUATION_WEIGHT.get(profile["situation_emploi"], 0.1)
     factors.append((
-        "Disponibilité",
-        dispo_w,
-        f"disponibilité « {profile['disponibilite']} »",
+        "Situation professionnelle",
+        situation_w,
+        f"situation « {profile['situation_emploi']} »",
     ))
 
-    motivation = profile["motivation_score"]
+    qualite = profile["qualite_dossier_score"]
     factors.append((
-        "Motivation exprimée",
-        motivation,
-        f"score de motivation {motivation:.2f}",
+        "Qualité du dossier",
+        qualite,
+        f"score de qualité du dossier {qualite:.2f}",
     ))
 
-    budget_ratio = min(profile["budget_disponible_keur"] / (profile["surface_visee_ha"] * 4 + 1), 2) / 2
+    taux_couverture = min(
+        (profile["revenu_mensuel_eur"] * 12) / (profile["montant_pret_keur"] * 1000 + 1), 2
+    ) / 2
     factors.append((
-        "Adéquation budget / surface",
-        budget_ratio,
-        f"budget {profile['budget_disponible_keur']:.0f} k€ pour {profile['surface_visee_ha']:.1f} ha",
+        "Capacité de remboursement (revenu / montant)",
+        taux_couverture,
+        f"revenu {profile['revenu_mensuel_eur']:.0f} €/mois pour un prêt de {profile['montant_pret_keur']:.0f} k€",
     ))
 
     factors.sort(key=lambda x: x[1], reverse=True)
@@ -69,34 +71,35 @@ def _generate_recommendation(score: float, profile: dict) -> str:
     lines = []
 
     if score >= 0.7:
-        lines.append("Profil globalement favorable à une transmission réussie.")
+        lines.append("Profil globalement favorable à l'octroi du crédit.")
     elif score >= 0.45:
-        lines.append("Profil intermédiaire : la candidature est recevable mais présente des points de vigilance.")
+        lines.append("Profil intermédiaire : le dossier est recevable mais présente des points de vigilance.")
     else:
-        lines.append("Profil fragile : un accompagnement renforcé est recommandé avant validation.")
+        lines.append("Profil à risque : une analyse complémentaire est recommandée avant validation.")
 
-    if profile["experience_annees"] < 3:
-        lines.append("- Expérience agricole limitée : envisager une période de tutorat ou de stage préalable.")
+    if profile["anciennete_emploi_annees"] < 1:
+        lines.append("- Ancienneté professionnelle très faible : envisager des garanties ou un co-emprunteur.")
 
-    if profile["disponibilite"] in ("sous 1 an", "différée"):
-        lines.append("- Disponibilité tardive : à anticiper dans le calendrier de transmission du cédant.")
+    if profile["situation_emploi"] in ("CDD", "sans emploi"):
+        lines.append("- Situation professionnelle instable : à anticiper dans l'analyse du risque de défaut.")
 
-    if profile["adequation_production"] < 0.4:
-        lines.append("- Adéquation formation/production faible : une formation complémentaire ciblée serait utile.")
+    if profile["adequation_revenu_credit"] < 0.4:
+        lines.append("- Adéquation profil/capacité de remboursement faible : vérifier la cohérence du dossier.")
 
-    budget_ratio = profile["budget_disponible_keur"] / (profile["surface_visee_ha"] * 4 + 1)
-    if budget_ratio < 0.5:
-        lines.append("- Budget potentiellement insuffisant au regard de la surface visée : vérifier le plan de financement.")
+    taux_couverture = (profile["revenu_mensuel_eur"] * 12) / (profile["montant_pret_keur"] * 1000 + 1)
+    if taux_couverture < 0.05:
+        lines.append("- Taux d'endettement potentiellement élevé au regard du montant emprunté : vérifier le plan de financement.")
 
-    if profile["motivation_score"] < 0.3:
-        lines.append("- Motivation exprimée peu détaillée : recommander un entretien approfondi.")
+    if profile["qualite_dossier_score"] < 0.3:
+        lines.append("- Dossier peu détaillé : recommander un entretien approfondi avec le conseiller.")
 
     return "\n".join(lines)
 
 
-def score_candidature(profile: dict, model_path: str = MODEL_PATH) -> dict:
-    """Calcule le score de réussite prédit, les facteurs principaux et une
-    recommandation pour un profil de candidature donné (dict de features brutes)."""
+def score_credit(profile: dict, model_path: str = MODEL_PATH) -> dict:
+    """Calcule le score de réussite de remboursement prédit, les facteurs
+    principaux et une recommandation pour un profil de demande de crédit donné
+    (dict de features brutes)."""
     pipeline = _load_model(model_path)
     df = build_profile_dataframe(profile)
     feature_cols = get_feature_columns()
@@ -114,17 +117,17 @@ def score_candidature(profile: dict, model_path: str = MODEL_PATH) -> dict:
 
 if __name__ == "__main__":
     demo_profile = {
-        "experience_annees": 6.0,
-        "formation": "BTSA",
-        "production_visee": "bio",
-        "surface_visee_ha": 25.0,
-        "disponibilite": "immédiate",
-        "budget_disponible_keur": 120.0,
-        "region": "Bretagne",
-        "motivation_score": 0.65,
-        "adequation_production": 0.6,
+        "anciennete_emploi_annees": 6.0,
+        "niveau_etude": "bac+3",
+        "type_credit": "immobilier",
+        "montant_pret_keur": 25.0,
+        "situation_emploi": "CDI",
+        "revenu_mensuel_eur": 2800.0,
+        "region": "Ile-de-France",
+        "qualite_dossier_score": 0.65,
+        "adequation_revenu_credit": 0.6,
     }
-    result = score_candidature(demo_profile)
+    result = score_credit(demo_profile)
     print(f"Score prédit : {result['score']:.2%}")
     print("Facteurs principaux :")
     for name, weight, detail in result["top_factors"]:

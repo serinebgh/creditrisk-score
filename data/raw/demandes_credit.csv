@@ -1,0 +1,801 @@
+anciennete_emploi_annees,niveau_etude,type_credit,montant_pret_keur,situation_emploi,revenu_mensuel_eur,region,objet_pret_texte,qualite_dossier_score,adequation_revenu_credit,probabilite_remboursement,remboursement_reussi
+8.4,bac,consommation,5.1,indépendant,1230.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.609,0.302,0.824,0
+11.3,bac,consommation,60.5,CDI,3870.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.048,0.487,0.6635,1
+7.3,aucun,consommation,17.6,indépendant,3143.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.29,0.0,0.6693,1
+6.6,bac+5,consommation,12.9,CDI,3655.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.3,0.918,0.9247,1
+12.3,bac,auto,24.8,sans emploi,800.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.273,0.445,0.6644,1
+7.0,aucun,consommation,33.5,CDI,800.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.254,0.0,0.5217,0
+9.4,bac+3,immobilier,130.1,CDI,3729.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.063,0.855,0.8406,1
+8.8,bac,immobilier,54.1,indépendant,800.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.872,0.363,0.6532,1
+12.3,aucun,auto,28.0,CDI,4514.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.44,0.0,0.85,1
+5.8,aucun,travaux,78.6,CDI,800.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.046,0.017,0.6809,0
+15.2,bac,consommation,38.3,CDD,3981.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.935,0.43,0.8287,1
+4.7,bac+3,immobilier,68.8,CDI,1556.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.125,0.838,0.8559,1
+9.8,aucun,consommation,28.2,indépendant,4268.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.392,0.0,0.6902,1
+9.0,bac+5,immobilier,119.2,CDI,7291.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.158,1.0,0.9103,1
+4.4,bac+3,consommation,5.5,CDI,800.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.429,0.837,0.7727,1
+10.4,bac+3,travaux,39.6,CDI,3774.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.164,0.81,0.7997,1
+6.1,aucun,consommation,14.9,CDD,800.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.801,0.0,0.395,0
+3.3,aucun,consommation,53.2,sans emploi,3397.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.056,0.0,0.081,0
+11.3,bac+3,auto,26.0,CDI,2511.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.417,0.83,0.9658,1
+2.3,bac,auto,33.1,sans emploi,2982.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.333,0.402,0.5353,1
+3.8,bac,travaux,63.9,indépendant,1524.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.366,0.379,0.5827,0
+7.3,bac+3,consommation,109.4,CDD,3893.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.706,0.764,0.5391,0
+12.3,aucun,auto,93.0,CDD,800.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.782,0.0,0.324,0
+10.8,bac+3,auto,21.4,CDD,4538.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.14,0.782,0.8501,1
+8.3,bac+5,immobilier,51.1,sans emploi,2227.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.915,0.899,0.9496,1
+1.6,bac+3,immobilier,31.0,indépendant,836.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.682,0.716,0.6683,1
+4.5,bac,immobilier,15.7,indépendant,5033.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.235,0.38,0.7898,1
+5.3,bac+3,auto,31.0,CDI,2706.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.57,0.717,0.8436,1
+3.1,bac,professionnel,106.7,CDI,5471.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.108,0.393,0.6579,0
+1.2,bac+3,auto,92.5,CDD,4510.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.111,0.717,0.7618,1
+7.5,bac+3,immobilier,50.9,CDI,1683.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.829,0.834,0.894,1
+11.1,bac+3,immobilier,10.1,CDI,2681.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.79,0.8689,1
+5.0,bac,auto,39.5,CDI,2969.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.495,0.29,0.8726,1
+12.2,aucun,travaux,24.8,CDI,4937.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.52,0.0,0.7976,1
+2.0,aucun,auto,22.5,CDD,3413.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.469,0.103,0.6357,0
+3.0,bac,consommation,53.2,CDD,3047.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.529,0.345,0.4699,1
+7.4,bac,travaux,96.9,indépendant,2520.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.504,0.471,0.8501,1
+4.7,bac,immobilier,70.0,CDI,2729.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.733,0.353,0.7989,1
+10.4,bac,consommation,25.9,indépendant,4626.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.724,0.391,0.88,0
+9.3,bac+3,professionnel,68.5,indépendant,2805.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.831,0.731,0.8827,1
+5.0,bac+5,auto,13.9,CDD,2247.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.562,0.859,0.8279,1
+2.2,aucun,immobilier,12.6,indépendant,2010.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.814,0.08,0.6096,1
+4.5,bac+3,professionnel,10.6,indépendant,2025.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.491,0.704,0.8024,1
+9.5,bac+3,travaux,55.4,indépendant,837.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.282,0.723,0.8737,1
+10.7,bac,auto,73.4,sans emploi,1749.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.791,0.387,0.6513,1
+4.7,aucun,consommation,72.2,CDD,4898.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.632,0.033,0.2639,1
+1.2,bac+3,immobilier,20.7,indépendant,2511.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.942,0.779,0.676,1
+1.9,bac+5,travaux,5.8,indépendant,3786.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.399,0.993,0.7018,1
+9.0,bac+3,auto,19.7,CDI,800.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.127,0.886,0.9083,1
+4.9,bac+5,immobilier,18.7,sans emploi,3596.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.662,0.869,0.7244,1
+5.0,bac+5,consommation,43.9,CDI,2574.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.552,1.0,0.9254,1
+2.9,bac,professionnel,43.5,CDI,2126.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.097,0.424,0.67,0
+2.9,bac,travaux,36.5,sans emploi,3053.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.273,0.347,0.4455,0
+12.0,bac,immobilier,56.4,CDD,2106.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.529,0.411,0.7838,1
+9.2,bac+5,immobilier,164.2,CDI,800.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.636,1.0,0.9341,1
+4.0,aucun,professionnel,35.9,CDI,4091.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.111,0.0,0.1831,0
+7.0,bac,professionnel,49.9,CDI,3140.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.107,0.418,0.6925,1
+7.9,bac+3,auto,41.8,indépendant,2360.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.139,0.707,0.8153,1
+18.8,bac,consommation,27.6,CDI,1447.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.768,0.396,0.9696,1
+2.7,bac+3,auto,61.2,sans emploi,800.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.148,0.697,0.7529,1
+7.9,bac,auto,34.7,sans emploi,3113.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.745,0.395,0.4778,1
+12.0,bac+5,immobilier,23.5,indépendant,5059.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.242,0.982,0.9117,1
+17.4,bac+3,immobilier,24.8,CDD,3084.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.246,0.707,0.7632,1
+3.9,bac,immobilier,75.0,CDI,864.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.416,0.368,0.8453,0
+4.8,bac+3,travaux,60.2,CDI,3115.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.172,0.933,0.9118,1
+10.5,bac,immobilier,29.8,CDD,2725.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.74,0.33,0.8013,1
+1.6,bac,immobilier,55.8,CDI,4010.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.232,0.371,0.6808,1
+8.4,bac+3,auto,42.1,CDI,3649.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.771,0.775,0.9646,1
+23.2,bac+3,immobilier,50.4,CDI,800.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.625,0.902,0.9847,1
+9.0,aucun,immobilier,27.1,CDI,3563.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.076,0.0,0.7784,0
+0.6,aucun,consommation,19.2,indépendant,1395.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.207,0.021,0.4151,0
+3.3,bac+3,auto,34.6,CDD,810.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.569,0.712,0.6696,1
+4.0,bac,consommation,21.8,sans emploi,2536.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.57,0.417,0.6993,1
+13.8,bac,professionnel,20.6,CDD,3375.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.561,0.462,0.901,1
+5.9,aucun,immobilier,14.2,sans emploi,800.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.714,0.061,0.3995,1
+1.2,bac,professionnel,5.8,indépendant,3786.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.508,0.377,0.6394,0
+6.4,bac+3,professionnel,30.2,sans emploi,3869.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.246,0.71,0.8317,1
+7.4,aucun,travaux,83.8,indépendant,2866.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.606,0.0,0.7538,1
+4.4,bac,consommation,71.3,CDI,1585.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.194,0.405,0.5655,1
+2.8,bac+5,consommation,109.6,sans emploi,1429.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.152,0.86,0.5763,0
+24.8,aucun,consommation,19.9,CDI,4236.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.233,0.0,0.9092,1
+12.0,bac+3,consommation,63.7,CDI,800.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.094,0.716,0.8912,1
+12.7,bac,immobilier,38.5,CDI,4290.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.264,0.42,0.8126,1
+5.9,bac+3,professionnel,24.8,indépendant,2569.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.001,0.615,0.8933,1
+3.8,bac+3,consommation,78.0,indépendant,2666.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.302,0.707,0.7723,1
+4.6,bac+3,consommation,38.8,indépendant,800.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.058,0.639,0.7299,1
+2.0,aucun,auto,9.7,sans emploi,2595.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.212,0.0,0.5784,1
+18.6,bac,immobilier,70.8,CDI,3659.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.17,0.458,0.8498,0
+6.1,bac+3,auto,53.4,indépendant,929.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.163,0.729,0.7195,0
+15.9,aucun,auto,45.6,CDI,3498.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.472,0.057,0.6445,1
+4.8,aucun,auto,16.9,sans emploi,2925.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.084,0.078,0.347,1
+9.1,aucun,auto,49.1,CDI,1899.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.218,0.0,0.3705,1
+7.7,bac+5,immobilier,100.6,CDI,3997.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.723,1.0,0.9564,1
+1.8,bac+3,auto,52.4,indépendant,800.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.813,0.627,0.7938,1
+20.1,bac,auto,12.5,CDD,3285.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.334,0.437,0.8618,1
+4.9,bac+3,professionnel,55.0,CDD,5067.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.076,0.675,0.6768,0
+2.4,bac,immobilier,52.8,indépendant,4816.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.439,0.353,0.7254,1
+10.6,bac,auto,67.0,CDD,3346.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.1,0.431,0.4792,1
+6.6,bac,immobilier,51.9,indépendant,2378.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.717,0.447,0.7653,1
+8.6,bac,auto,20.6,CDI,1910.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.545,0.446,0.8901,1
+7.1,aucun,auto,44.0,CDI,2376.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.596,0.011,0.3879,0
+0.7,bac+3,consommation,35.0,CDI,3561.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.744,0.807,0.9123,1
+3.2,bac+3,professionnel,47.5,CDI,1670.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.261,0.826,0.617,1
+3.1,bac,immobilier,79.7,indépendant,3860.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.587,0.415,0.6364,1
+12.6,bac,consommation,26.1,indépendant,5786.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.728,0.427,0.7791,1
+6.8,aucun,immobilier,119.8,indépendant,2713.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.617,0.01,0.7135,1
+9.5,bac+5,immobilier,54.8,indépendant,918.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.701,1.0,0.8245,1
+5.1,bac+5,auto,71.1,CDD,917.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.382,0.819,0.5356,1
+9.8,bac+5,immobilier,65.2,CDD,3887.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.804,0.893,0.9032,1
+5.9,bac,consommation,53.4,CDI,2716.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.674,0.331,0.7357,1
+5.6,aucun,consommation,59.8,CDI,4028.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.818,0.014,0.4606,0
+7.6,aucun,consommation,2.0,indépendant,2053.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.795,0.082,0.7695,1
+7.1,aucun,auto,65.1,indépendant,3963.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.179,0.0,0.1999,0
+29.9,aucun,consommation,21.9,CDI,2578.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.427,0.006,0.8284,1
+3.2,aucun,auto,40.4,CDI,1774.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.536,0.038,0.4752,1
+1.6,bac+5,immobilier,53.2,CDD,2239.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.484,0.797,0.818,1
+8.4,aucun,immobilier,81.9,CDD,1124.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.001,0.0,0.5348,0
+3.6,aucun,consommation,21.9,CDI,5585.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.855,0.018,0.8379,1
+0.6,bac+3,professionnel,30.8,indépendant,2665.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.183,0.555,0.6233,0
+2.5,bac,immobilier,33.7,sans emploi,3702.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.536,0.351,0.2088,1
+25.8,bac+3,consommation,47.9,CDI,2048.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.744,0.855,0.9824,1
+3.1,bac,consommation,35.2,sans emploi,1327.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.462,0.45,0.702,1
+1.1,bac+3,travaux,60.0,CDI,2473.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.21,0.819,0.8829,1
+24.8,bac,auto,10.0,indépendant,4342.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.78,0.444,0.9638,1
+2.5,bac,consommation,38.2,indépendant,2071.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.425,0.411,0.4349,1
+35.0,bac+3,consommation,106.6,CDI,1581.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.494,0.828,0.9581,1
+4.9,bac,travaux,35.3,sans emploi,3018.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.296,0.384,0.7713,0
+20.2,bac,immobilier,54.9,indépendant,3499.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.478,0.406,0.749,1
+5.5,bac,professionnel,74.3,sans emploi,5100.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.225,0.368,0.325,0
+9.2,aucun,immobilier,53.8,CDI,3295.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.033,0.063,0.7178,1
+6.0,bac+3,travaux,126.2,sans emploi,3702.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.399,0.776,0.6212,1
+5.5,bac,immobilier,44.6,sans emploi,3807.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.588,0.469,0.442,0
+7.9,aucun,immobilier,61.9,indépendant,1186.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.097,0.0,0.6376,1
+9.4,aucun,immobilier,49.2,CDI,1451.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.766,0.0,0.7548,1
+7.5,bac+3,auto,93.8,CDD,1283.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.379,0.764,0.7077,0
+6.9,bac,auto,31.8,indépendant,935.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.254,0.427,0.4735,0
+3.6,bac+3,immobilier,132.3,sans emploi,3914.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.715,0.716,0.8805,1
+6.2,bac+3,auto,26.5,indépendant,3206.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.536,0.668,0.8345,1
+18.5,aucun,auto,112.8,CDI,2911.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.245,0.021,0.8764,0
+3.5,bac+3,consommation,20.0,CDI,800.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.867,0.746,0.9242,1
+8.1,bac,travaux,63.2,CDD,5678.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.24,0.432,0.5882,1
+14.9,aucun,consommation,42.1,sans emploi,1548.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.326,0.069,0.4279,1
+9.5,bac+3,immobilier,73.3,CDI,5673.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.333,0.882,0.9586,1
+12.7,bac+5,immobilier,55.8,CDD,800.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.872,0.935,0.9614,1
+2.4,bac,professionnel,70.9,sans emploi,1663.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.331,0.1383,0
+8.1,bac,immobilier,19.5,CDI,800.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.128,0.41,0.7947,1
+5.3,bac,auto,11.7,CDI,3307.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.737,0.507,0.8646,1
+5.4,bac,professionnel,17.1,CDD,1258.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.044,0.357,0.3777,0
+17.5,bac,professionnel,16.7,CDD,1298.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.264,0.397,0.8191,0
+5.5,bac,auto,19.3,CDI,878.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.268,0.471,0.5566,1
+8.3,bac,consommation,27.8,sans emploi,3888.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.759,0.431,0.6728,1
+1.1,aucun,auto,27.7,indépendant,3796.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.38,0.124,0.3695,0
+20.2,bac+3,consommation,42.8,sans emploi,5337.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.426,0.663,0.8594,1
+12.2,bac+3,immobilier,23.1,sans emploi,1840.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.635,0.651,0.8081,1
+6.4,bac+3,immobilier,24.5,sans emploi,3106.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.771,0.761,0.6989,0
+5.1,aucun,consommation,36.7,indépendant,995.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.094,0.0,0.5973,1
+10.2,bac,immobilier,79.6,CDI,2331.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.163,0.39,0.8102,1
+14.8,bac,consommation,31.4,indépendant,2074.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.715,0.397,0.9426,1
+20.3,aucun,auto,40.9,CDI,3450.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.256,0.052,0.8068,0
+11.9,aucun,travaux,45.4,CDD,4224.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.214,0.031,0.4577,1
+7.0,bac,travaux,21.0,CDI,4187.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.77,0.423,0.9543,1
+13.2,bac+3,auto,33.6,indépendant,1620.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.586,0.68,0.8381,0
+11.6,aucun,consommation,25.9,CDI,4198.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.43,0.061,0.7633,1
+7.0,bac+3,immobilier,75.0,CDI,2738.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.75,1.0,0.9473,1
+11.3,bac,auto,71.2,CDI,2346.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.803,0.435,0.7592,1
+11.2,bac+3,immobilier,24.0,CDD,1808.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.849,0.705,0.9172,1
+6.3,bac,travaux,40.4,CDD,2016.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.433,0.335,0.6854,1
+4.3,bac,travaux,61.9,CDI,5239.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.84,0.368,0.9024,1
+10.5,bac,professionnel,52.0,sans emploi,3230.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.27,0.389,0.7184,0
+2.7,bac+5,travaux,55.6,sans emploi,3044.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.798,0.873,0.8793,1
+2.2,bac,professionnel,21.1,CDI,2433.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.822,0.399,0.7963,1
+8.4,bac,immobilier,110.3,CDD,6224.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.677,0.489,0.6277,1
+10.3,bac,professionnel,27.5,indépendant,4627.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.104,0.462,0.9258,1
+8.4,bac+3,consommation,26.9,CDI,1791.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.24,0.792,0.7372,1
+9.0,aucun,auto,15.5,indépendant,2417.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.627,0.0,0.4625,0
+10.2,bac,consommation,37.8,CDI,2500.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.493,0.467,0.8833,1
+17.6,bac,auto,84.8,sans emploi,3004.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.087,0.398,0.845,1
+12.1,bac+5,immobilier,51.6,sans emploi,1818.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.056,0.814,0.7785,0
+11.8,bac,immobilier,39.9,sans emploi,3414.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.844,0.436,0.8542,1
+7.9,bac,immobilier,68.0,indépendant,4833.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.143,0.451,0.3883,1
+8.2,bac+5,auto,83.5,indépendant,961.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.23,0.879,0.7751,1
+5.9,bac,travaux,71.1,sans emploi,1221.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.069,0.359,0.1867,0
+8.8,aucun,consommation,8.9,CDI,2124.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.434,0.0,0.812,1
+2.6,aucun,auto,68.4,CDI,2188.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.801,0.037,0.3691,0
+17.6,aucun,auto,57.0,indépendant,5598.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.29,0.0,0.5289,1
+3.3,aucun,auto,23.7,CDI,4202.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.302,0.0,0.6779,1
+12.0,bac,immobilier,57.1,CDI,4122.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.463,0.436,0.9184,1
+16.2,bac+3,travaux,84.9,CDI,2430.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.09,0.777,0.8989,1
+12.0,bac+3,immobilier,28.3,indépendant,2399.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.574,0.727,0.9183,1
+27.4,aucun,consommation,74.3,CDI,800.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.077,0.0,0.8595,0
+0.7,bac,consommation,52.4,CDI,3894.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.743,0.332,0.7057,1
+4.6,aucun,consommation,2.3,CDI,3487.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.266,0.038,0.475,0
+16.0,bac+5,travaux,41.9,indépendant,4600.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.297,1.0,0.9557,1
+2.1,aucun,immobilier,51.0,sans emploi,2505.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.412,0.046,0.3666,1
+3.3,bac,travaux,34.5,CDI,2602.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.935,0.373,0.8785,1
+9.8,bac,consommation,53.6,CDD,3038.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.568,0.36,0.7454,0
+7.0,bac,consommation,38.9,CDD,4049.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.924,0.468,0.6442,1
+9.3,bac,consommation,148.5,CDI,800.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.399,0.324,0.8232,1
+7.4,bac+3,travaux,32.9,sans emploi,3830.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.145,0.763,0.7176,1
+7.9,aucun,professionnel,24.2,CDD,2771.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.466,0.066,0.475,1
+3.6,bac+5,auto,72.0,indépendant,1318.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.205,1.0,0.7598,0
+7.7,bac,travaux,35.8,CDI,800.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.38,0.366,0.6638,0
+4.8,bac+3,consommation,40.3,CDI,2609.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.823,0.759,0.9351,1
+5.4,bac+3,auto,38.0,sans emploi,4827.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",1.0,0.689,0.6534,0
+11.9,bac+5,professionnel,69.5,CDD,5145.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.642,0.835,0.8257,1
+2.0,aucun,auto,19.2,sans emploi,3298.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.976,0.0,0.4381,0
+0.4,bac,consommation,74.2,sans emploi,5547.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.489,0.432,0.7029,1
+11.3,bac,immobilier,60.0,CDI,2740.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.609,0.432,0.9161,1
+7.7,bac,immobilier,120.0,CDD,4135.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.638,0.348,0.4261,1
+16.1,bac,travaux,48.5,indépendant,2168.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.736,0.434,0.9325,1
+3.4,bac+5,auto,20.3,CDD,2080.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.249,0.923,0.8952,1
+6.2,bac+5,auto,48.8,CDI,1851.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.205,1.0,0.7929,1
+7.2,bac,immobilier,52.8,CDI,800.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.404,0.428,0.4056,0
+4.0,bac,auto,89.4,CDD,4602.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.871,0.453,0.6802,1
+3.1,bac+3,travaux,20.2,CDD,1902.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.655,0.724,0.8723,1
+11.7,bac+5,travaux,12.5,CDD,1678.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.095,0.949,0.9509,1
+1.8,aucun,immobilier,49.5,CDI,1148.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.135,0.0,0.2945,0
+2.6,bac,consommation,123.1,CDI,2514.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.522,0.394,0.8693,1
+6.0,bac+3,auto,65.6,sans emploi,5269.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.391,0.698,0.3756,0
+12.7,bac,consommation,68.0,indépendant,5731.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.26,0.388,0.7265,1
+4.3,bac,auto,15.1,indépendant,800.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.545,0.422,0.6138,1
+3.8,bac+5,auto,44.3,indépendant,2304.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.721,1.0,0.9322,0
+5.7,bac+5,auto,90.4,indépendant,1352.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.612,1.0,0.9327,1
+8.7,bac+5,consommation,53.2,indépendant,4184.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.81,0.991,0.9552,1
+5.0,bac+3,auto,11.8,indépendant,3201.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.332,0.663,0.6683,1
+13.8,bac,auto,43.7,sans emploi,1909.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.823,0.455,0.8457,1
+14.2,bac,travaux,62.7,sans emploi,2902.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.834,0.417,0.8162,0
+6.0,bac,consommation,40.6,sans emploi,2132.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.419,0.349,0.2864,1
+22.7,bac,auto,22.2,indépendant,5060.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.514,0.39,0.7834,1
+7.0,bac,travaux,73.3,indépendant,3566.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.259,0.313,0.7573,1
+13.9,bac,travaux,32.0,CDD,3738.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.395,0.402,0.7725,1
+8.5,bac,immobilier,56.5,sans emploi,800.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.342,0.39,0.3463,0
+8.4,bac+3,consommation,42.9,indépendant,2706.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.243,0.671,0.7712,1
+1.4,bac,immobilier,31.1,CDD,5716.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.638,0.479,0.7403,1
+2.4,bac,consommation,131.5,CDD,4657.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.251,0.342,0.4651,0
+5.3,aucun,immobilier,28.7,CDD,800.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.601,0.035,0.235,0
+14.2,aucun,consommation,45.3,CDD,2361.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.499,0.109,0.8437,1
+8.6,bac+3,immobilier,42.8,CDI,1118.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.824,0.854,0.9538,1
+5.3,bac,auto,48.7,indépendant,5196.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.636,0.398,0.6978,1
+10.4,aucun,professionnel,125.6,indépendant,3142.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.539,0.0,0.5225,1
+13.8,bac+3,auto,62.8,CDI,1725.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.779,0.732,0.9459,1
+6.7,bac,travaux,30.9,sans emploi,2848.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.554,0.379,0.4431,1
+7.9,aucun,professionnel,102.6,CDD,800.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.873,0.0,0.5694,1
+7.2,bac,travaux,69.7,CDI,1281.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.719,0.364,0.6327,1
+6.4,aucun,immobilier,31.3,sans emploi,2851.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.0,0.2906,0
+3.4,bac+3,travaux,93.2,CDD,3984.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.021,0.695,0.4445,1
+3.2,bac,immobilier,15.0,CDD,800.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.272,0.424,0.3759,1
+10.4,aucun,auto,18.6,indépendant,2266.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.23,0.0,0.79,1
+14.0,aucun,travaux,11.1,sans emploi,4214.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.203,0.0,0.5617,1
+5.3,bac,consommation,7.0,indépendant,800.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.668,0.392,0.7704,1
+5.2,aucun,auto,89.1,indépendant,3121.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.0,0.1413,0
+1.0,bac+3,auto,49.1,CDI,2892.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.65,0.892,0.8128,1
+0.8,aucun,travaux,12.0,CDD,5200.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.665,0.012,0.5486,1
+16.5,bac,consommation,42.1,CDD,2478.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.608,0.319,0.822,1
+3.6,bac,auto,75.7,indépendant,2560.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.508,0.421,0.3234,1
+28.6,bac,travaux,25.0,indépendant,3997.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.783,0.427,0.9601,1
+4.2,aucun,immobilier,34.5,sans emploi,943.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.589,0.0,0.3762,0
+1.4,bac+3,immobilier,135.2,CDD,2491.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.805,0.639,0.8367,1
+7.2,bac+3,consommation,36.8,CDI,2162.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.558,0.888,0.8631,1
+11.6,aucun,professionnel,12.9,sans emploi,2606.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.107,0.0,0.1961,0
+10.7,aucun,immobilier,29.6,CDD,3988.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.706,0.033,0.5153,1
+12.5,bac+5,immobilier,11.3,sans emploi,3576.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.811,0.91,0.8575,1
+2.8,bac,immobilier,66.1,sans emploi,1752.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.189,0.43,0.5201,1
+16.2,aucun,travaux,22.4,sans emploi,2991.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.082,0.085,0.2044,0
+16.9,aucun,immobilier,21.9,CDD,4887.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.611,0.028,0.7129,1
+17.4,bac+3,auto,142.7,CDD,1636.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.319,0.672,0.9295,1
+8.1,bac+3,professionnel,16.9,CDI,3003.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.564,0.855,0.9347,1
+5.0,bac,immobilier,14.5,indépendant,2530.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.289,0.368,0.8048,1
+4.6,bac+5,consommation,19.3,CDD,2712.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.864,0.908,0.7534,1
+1.4,bac,auto,77.2,indépendant,800.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.164,0.335,0.2518,1
+4.3,bac,travaux,60.6,sans emploi,4775.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.757,0.348,0.771,1
+0.4,bac,auto,29.3,CDI,1716.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.819,0.403,0.7585,1
+1.2,bac,auto,27.3,indépendant,4237.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.517,0.418,0.7038,0
+8.0,aucun,immobilier,57.7,indépendant,1930.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.942,0.0,0.4495,1
+5.4,aucun,consommation,50.3,indépendant,1924.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.383,0.025,0.4669,1
+7.8,bac,consommation,38.5,CDI,4498.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.598,0.359,0.7195,0
+11.0,bac+3,immobilier,62.0,CDI,4191.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",1.0,0.864,0.9746,1
+8.9,aucun,auto,18.3,sans emploi,3092.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.266,0.0,0.8173,0
+8.3,bac,travaux,22.7,indépendant,3866.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.137,0.344,0.7799,1
+6.2,bac,immobilier,64.1,CDI,2396.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.241,0.404,0.6392,1
+3.5,bac,immobilier,53.1,CDI,2788.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.596,0.354,0.3835,0
+2.1,bac+3,consommation,44.1,indépendant,1874.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.69,0.763,0.5679,0
+4.3,bac+3,auto,139.6,CDI,4066.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.736,0.8,0.9466,1
+6.3,bac+3,immobilier,70.8,CDD,1829.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.598,0.692,0.6335,0
+6.9,aucun,auto,29.9,CDD,4879.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.464,0.03,0.5034,0
+12.5,bac,immobilier,24.3,CDI,2358.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.576,0.35,0.9085,1
+5.9,bac,auto,54.7,indépendant,2829.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.362,0.336,0.81,1
+9.9,aucun,consommation,89.0,CDI,3862.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.565,0.02,0.6599,1
+1.6,aucun,consommation,9.8,CDI,2833.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.27,0.0,0.507,0
+8.1,aucun,immobilier,52.2,sans emploi,2383.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.228,0.0,0.3476,1
+7.7,bac,travaux,34.1,indépendant,2758.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.647,0.442,0.6958,1
+16.2,bac,immobilier,49.1,sans emploi,4051.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.57,0.426,0.7121,1
+5.4,aucun,consommation,13.6,CDI,1872.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.519,0.0,0.7194,1
+5.3,bac+3,auto,88.9,CDI,2623.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.659,0.769,0.8833,1
+11.1,bac+5,consommation,104.0,indépendant,2814.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.332,0.955,0.9642,1
+2.2,aucun,immobilier,66.7,indépendant,4010.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.518,0.089,0.5244,0
+8.0,bac+5,immobilier,116.9,sans emploi,2660.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.835,0.945,0.9115,1
+2.1,aucun,auto,32.9,CDI,5332.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.702,0.0,0.5101,0
+21.2,bac+5,immobilier,51.3,sans emploi,2581.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.857,0.929,0.9574,1
+4.7,bac+5,immobilier,67.4,sans emploi,2467.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.645,0.832,0.6629,1
+2.0,aucun,consommation,55.2,indépendant,2561.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.658,0.0,0.5041,1
+4.3,bac+3,travaux,36.0,CDI,957.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.372,0.805,0.8833,1
+8.0,bac+5,immobilier,38.8,indépendant,1349.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.23,1.0,0.8572,1
+9.7,bac+5,travaux,98.2,CDI,2057.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.926,0.995,0.9873,1
+15.7,bac+5,consommation,42.6,CDD,4390.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.404,0.912,0.9645,1
+3.9,bac,travaux,85.8,indépendant,2754.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.562,0.404,0.7867,1
+11.4,aucun,consommation,41.1,sans emploi,2121.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.593,0.0,0.5987,1
+1.2,bac+3,consommation,85.5,CDD,4517.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.327,0.685,0.8401,1
+2.6,bac,auto,45.7,indépendant,4972.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.588,0.379,0.4749,0
+1.7,bac,consommation,63.8,CDD,4558.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.827,0.412,0.8046,0
+3.3,bac,professionnel,26.6,indépendant,1606.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.228,0.421,0.445,0
+11.1,bac,immobilier,51.3,sans emploi,2107.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.912,0.41,0.655,0
+4.0,aucun,auto,26.9,CDI,5339.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.749,0.0,0.774,1
+4.6,bac+3,immobilier,32.4,sans emploi,3138.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.637,0.65,0.8422,1
+8.2,aucun,professionnel,34.3,sans emploi,2425.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.86,0.02,0.3381,0
+9.4,bac+3,auto,38.3,sans emploi,3806.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.729,0.774,0.7798,1
+4.8,bac+3,consommation,79.5,indépendant,4210.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.662,0.708,0.8175,0
+2.6,bac,travaux,31.5,sans emploi,2000.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.758,0.379,0.5224,1
+18.9,bac,professionnel,47.8,CDI,3107.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.835,0.411,0.9579,1
+4.8,bac,immobilier,85.7,CDD,4097.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.388,0.343,0.9116,1
+5.2,bac+5,consommation,63.0,CDI,1176.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.379,1.0,0.9094,1
+5.7,bac+3,travaux,10.0,CDI,2817.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.092,0.809,0.8234,1
+10.1,bac,immobilier,13.3,indépendant,1240.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.315,0.367,0.5662,0
+1.5,aucun,consommation,55.9,CDI,1423.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.2,0.0,0.3767,1
+23.9,aucun,auto,30.3,indépendant,2012.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.732,0.0,0.7513,1
+5.1,bac,consommation,11.7,sans emploi,3468.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.378,0.466,0.6952,1
+10.4,bac+5,auto,28.8,CDI,2349.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.792,0.99,0.9653,1
+2.0,bac+3,immobilier,57.2,CDD,1892.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.118,0.708,0.5394,0
+7.6,aucun,immobilier,34.0,CDI,2872.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.936,0.029,0.9075,1
+21.5,bac+3,immobilier,44.8,CDD,1194.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.045,0.663,0.8033,1
+19.5,bac,immobilier,36.2,CDD,3400.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.04,0.41,0.7884,1
+10.2,bac+3,consommation,25.9,indépendant,4384.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.667,0.714,0.9357,1
+3.1,aucun,auto,50.6,CDD,2689.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.119,0.0,0.4309,0
+15.1,bac,immobilier,10.6,sans emploi,2516.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.659,0.413,0.9084,1
+1.2,bac+5,consommation,23.5,sans emploi,3323.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.755,0.898,0.8388,1
+3.0,bac,consommation,70.6,indépendant,800.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.438,0.406,0.7258,1
+6.3,bac+3,auto,13.6,indépendant,3552.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.681,0.702,0.8293,0
+1.3,bac+5,professionnel,43.3,CDD,7143.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.127,0.913,0.8606,1
+4.3,aucun,auto,32.1,CDI,2628.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.639,0.067,0.7584,1
+11.6,aucun,travaux,30.0,sans emploi,2633.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.569,0.0,0.7259,1
+3.6,bac+3,immobilier,74.9,CDI,3841.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.3,0.783,0.634,1
+12.0,bac,consommation,84.2,sans emploi,5103.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.734,0.433,0.61,1
+28.1,aucun,professionnel,19.3,CDI,4165.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.518,0.024,0.9513,1
+8.9,bac,travaux,38.5,CDI,800.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.318,0.423,0.4042,0
+11.8,bac+3,consommation,8.1,sans emploi,3589.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.62,0.838,0.9078,1
+15.4,bac,consommation,72.3,sans emploi,6401.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.768,0.431,0.8837,1
+4.7,bac,auto,41.8,sans emploi,3671.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.769,0.457,0.5554,0
+11.6,bac+3,consommation,12.8,sans emploi,1184.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.339,0.685,0.7308,1
+4.6,bac,consommation,24.4,indépendant,3195.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.009,0.35,0.4497,1
+8.4,bac+3,professionnel,17.9,CDI,1007.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.302,0.784,0.8379,0
+12.9,bac,auto,23.3,CDI,4526.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.481,0.436,0.8717,1
+3.2,bac+5,immobilier,8.9,indépendant,1462.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.242,1.0,0.8093,0
+0.4,bac+3,consommation,97.6,CDI,2904.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.748,0.82,0.7731,0
+3.0,aucun,immobilier,19.9,sans emploi,1599.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.081,0.0,0.2226,0
+14.2,bac+3,immobilier,43.2,CDI,2035.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.297,0.781,0.901,1
+2.6,bac,auto,56.9,CDI,4881.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.43,0.391,0.8925,1
+13.7,aucun,consommation,84.2,CDI,2945.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.257,0.036,0.6373,0
+3.0,aucun,immobilier,44.3,CDI,2017.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.118,0.042,0.5178,0
+5.6,bac+3,immobilier,35.8,CDI,1197.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.128,0.75,0.7507,1
+6.6,aucun,immobilier,45.5,CDD,800.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.168,0.038,0.2846,0
+2.6,bac,travaux,19.2,CDI,1048.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.801,0.367,0.5399,1
+5.6,aucun,consommation,20.5,CDD,2957.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.078,0.023,0.2252,0
+1.4,bac,immobilier,35.2,sans emploi,4172.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.564,0.39,0.3587,0
+5.0,bac,immobilier,6.1,CDD,2016.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.655,0.478,0.7758,1
+6.2,bac,consommation,26.3,CDD,4999.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.717,0.379,0.8581,1
+0.5,bac,immobilier,30.7,indépendant,1795.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.67,0.409,0.3666,0
+2.9,aucun,consommation,127.6,CDI,2467.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.201,0.03,0.3757,0
+8.2,bac,auto,91.0,CDI,1289.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.792,0.356,0.6553,1
+2.3,bac,professionnel,56.7,sans emploi,4187.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.649,0.396,0.495,1
+9.3,bac+3,immobilier,73.4,CDD,5737.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.52,0.687,0.8968,1
+9.9,aucun,consommation,20.3,CDI,800.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.05,0.0,0.5027,1
+8.2,aucun,immobilier,46.3,indépendant,2315.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.359,0.0,0.4976,1
+11.5,aucun,professionnel,67.8,sans emploi,4571.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.577,0.056,0.7187,1
+1.3,bac,professionnel,20.5,CDD,800.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.114,0.37,0.5057,1
+13.3,bac,consommation,13.3,indépendant,3593.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.458,0.428,0.7886,1
+2.7,bac+3,auto,52.9,sans emploi,4510.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.087,0.716,0.6052,1
+7.2,bac,immobilier,14.6,CDD,2910.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.306,0.33,0.5754,0
+20.9,bac,travaux,60.1,CDD,3570.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.033,0.426,0.8378,1
+4.9,bac,consommation,83.3,CDI,5265.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.671,0.329,0.8235,1
+6.7,aucun,immobilier,21.0,CDI,5528.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.607,0.031,0.5504,0
+2.7,bac,auto,22.3,sans emploi,2713.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.031,0.375,0.4662,1
+20.8,bac,auto,81.8,indépendant,2055.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.44,0.4,0.8507,1
+3.0,bac,travaux,44.4,indépendant,1512.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.749,0.335,0.7189,0
+10.5,aucun,consommation,75.2,indépendant,4168.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.574,0.006,0.7156,1
+15.4,bac+3,consommation,36.1,CDI,880.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.842,0.846,0.9628,1
+11.3,bac+5,consommation,38.0,sans emploi,2446.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.684,0.86,0.8358,1
+8.6,aucun,immobilier,43.6,CDI,2944.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.168,0.0,0.7196,1
+7.1,bac,auto,112.1,sans emploi,2096.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.807,0.423,0.4944,1
+2.0,bac+3,immobilier,71.5,indépendant,3192.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.351,0.724,0.5338,1
+20.2,bac,consommation,25.7,CDI,6390.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.657,0.278,0.6967,1
+8.1,bac+3,auto,48.6,CDI,2630.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.323,0.901,0.8862,1
+6.7,bac,auto,34.4,sans emploi,2190.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.551,0.426,0.478,1
+2.5,bac+5,immobilier,30.0,CDI,4221.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.077,1.0,0.9042,1
+7.0,bac+5,immobilier,59.0,CDI,3135.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.532,0.993,0.7804,1
+6.4,aucun,consommation,51.6,CDD,4815.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.322,0.0,0.3519,0
+20.9,bac,immobilier,21.2,indépendant,3031.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.856,0.434,0.95,1
+6.7,bac,immobilier,43.7,indépendant,2452.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.049,0.372,0.4471,1
+6.9,aucun,consommation,29.3,CDI,800.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.79,0.027,0.7195,1
+2.5,bac,auto,56.7,sans emploi,800.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.634,0.389,0.3972,0
+3.5,bac+5,auto,28.4,CDI,800.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.852,1.0,0.9136,1
+9.7,aucun,auto,38.2,CDI,3331.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.336,0.0,0.7407,0
+1.0,bac,travaux,30.6,CDI,893.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.228,0.443,0.7536,1
+13.2,bac+3,auto,10.3,CDI,4558.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.263,0.741,0.9371,1
+13.5,bac,consommation,108.8,CDI,2842.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.45,0.512,0.7919,1
+3.2,bac,professionnel,43.4,CDI,2458.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.698,0.512,0.7425,1
+8.6,bac+5,consommation,111.1,CDI,1619.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.795,1.0,0.9556,1
+15.8,bac,auto,44.7,indépendant,3671.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.536,0.464,0.7636,0
+6.0,aucun,consommation,65.9,sans emploi,1674.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.854,0.0,0.3877,1
+5.2,aucun,auto,26.9,CDI,1420.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.537,0.058,0.558,0
+5.7,bac+5,auto,27.4,CDI,4464.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.314,0.995,0.9232,1
+8.1,bac,auto,41.8,sans emploi,3296.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.398,0.322,0.4239,0
+3.9,bac,auto,110.5,sans emploi,2471.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.486,0.475,0.2547,0
+4.8,aucun,immobilier,21.8,CDD,3698.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.013,0.056,0.5052,0
+8.2,bac,auto,8.1,CDI,2813.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.059,0.398,0.8792,1
+4.5,bac+5,immobilier,80.7,indépendant,3336.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.786,0.939,0.7009,0
+2.3,bac,auto,68.4,CDI,1656.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.455,0.371,0.724,0
+0.9,bac+5,consommation,31.8,CDI,5699.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.909,0.9194,1
+6.8,bac,professionnel,136.7,indépendant,1989.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.415,0.447,0.7405,0
+15.1,bac,immobilier,140.2,indépendant,4978.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.526,0.32,0.7531,1
+8.9,bac+3,consommation,9.6,indépendant,2536.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.27,0.714,0.7802,1
+2.4,bac,auto,26.5,CDD,3930.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.563,0.358,0.6607,1
+3.5,bac,immobilier,41.6,CDI,3828.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.709,0.329,0.8031,0
+5.1,bac+3,immobilier,55.7,CDI,4406.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.524,0.812,0.8877,1
+21.4,bac,immobilier,50.4,CDD,1623.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.146,0.383,0.7806,1
+22.1,bac,immobilier,43.3,sans emploi,4306.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.299,0.442,0.713,1
+20.4,bac+5,immobilier,19.3,CDI,5385.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.725,0.937,0.9864,1
+7.4,aucun,auto,60.2,indépendant,2438.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.731,0.0,0.6314,0
+35.0,bac,auto,62.4,CDI,2849.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.104,0.281,0.9171,1
+3.6,aucun,immobilier,77.2,CDI,2067.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.073,0.0,0.4543,0
+5.0,bac,immobilier,17.2,CDD,2315.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.793,0.49,0.8969,1
+12.5,aucun,immobilier,37.2,CDI,5196.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.053,0.104,0.6482,1
+8.2,bac+3,auto,30.7,indépendant,1394.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.849,0.705,0.9321,1
+8.6,aucun,auto,16.9,indépendant,1481.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.704,0.0,0.5142,1
+2.8,bac+3,auto,36.8,CDI,5055.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.239,0.785,0.9175,1
+6.4,bac,immobilier,20.0,CDI,3674.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.437,0.444,0.917,1
+3.7,bac,immobilier,14.7,CDI,5769.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.26,0.374,0.735,1
+1.9,bac,professionnel,69.0,sans emploi,2169.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.632,0.412,0.7223,1
+4.1,bac+3,immobilier,31.7,CDD,2977.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.554,0.699,0.8153,1
+8.2,bac,immobilier,25.5,indépendant,1875.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.236,0.372,0.5573,1
+11.1,bac,immobilier,89.0,CDI,3001.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.309,0.374,0.7557,0
+0.9,bac+3,professionnel,63.6,CDD,800.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.389,0.715,0.7697,1
+6.6,bac,consommation,7.3,CDI,3759.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.715,0.351,0.9139,1
+6.1,aucun,consommation,55.9,indépendant,3253.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.08,0.023,0.2738,0
+7.9,bac+5,professionnel,55.8,CDD,2719.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.553,0.876,0.8362,1
+2.4,bac,immobilier,35.7,indépendant,2253.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.243,0.406,0.6053,0
+2.5,aucun,professionnel,34.8,CDI,1547.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.324,0.069,0.4346,1
+15.4,bac,immobilier,11.4,CDI,3819.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.501,0.392,0.9778,1
+3.2,aucun,consommation,135.7,CDI,1160.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.656,0.046,0.5932,0
+4.8,aucun,auto,36.7,indépendant,3517.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.28,0.0,0.4511,0
+5.2,bac+3,auto,54.0,sans emploi,5704.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.5,0.676,0.8375,1
+3.7,aucun,professionnel,38.1,CDI,4880.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.61,0.001,0.5959,0
+9.5,bac+3,immobilier,25.8,indépendant,800.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.089,0.796,0.8745,1
+8.9,bac+5,professionnel,72.3,CDD,2049.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.375,0.802,0.6138,1
+5.9,bac,auto,47.6,CDI,3390.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.893,0.395,0.7947,1
+3.9,bac+3,consommation,36.9,CDI,2702.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.341,0.873,0.9196,1
+5.6,bac+3,professionnel,53.6,CDI,841.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.359,0.761,0.9275,1
+7.0,bac+5,immobilier,40.5,CDD,3339.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.907,0.889,0.8368,1
+3.5,bac,professionnel,115.7,indépendant,2786.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.634,0.417,0.5214,1
+10.0,aucun,consommation,70.8,CDD,5480.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.559,0.009,0.6397,1
+13.2,bac,consommation,59.3,sans emploi,2445.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.013,0.478,0.5134,1
+17.2,bac,immobilier,12.6,CDD,4435.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.407,0.422,0.8389,1
+16.5,aucun,auto,60.6,sans emploi,1026.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.976,0.066,0.7651,1
+5.2,bac,consommation,59.7,CDD,1361.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.425,0.382,0.4927,0
+7.3,aucun,auto,20.3,sans emploi,3810.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.763,0.0,0.2692,0
+5.8,bac+5,immobilier,12.4,sans emploi,4317.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.68,0.889,0.7293,1
+5.8,bac,immobilier,69.0,CDD,1460.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.057,0.342,0.4905,0
+5.5,aucun,travaux,74.4,sans emploi,2834.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.284,0.024,0.1252,1
+6.7,aucun,immobilier,27.5,sans emploi,866.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.714,0.0,0.3598,1
+14.7,aucun,consommation,26.6,indépendant,2546.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.09,0.0,0.4076,0
+8.4,bac,professionnel,47.1,CDD,3972.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.415,0.425,0.8588,1
+2.3,aucun,immobilier,31.6,indépendant,2191.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.639,0.0,0.7627,1
+12.8,bac,immobilier,12.1,sans emploi,2451.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.165,0.439,0.574,0
+7.8,aucun,consommation,20.1,indépendant,1218.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.691,0.0,0.6173,0
+9.5,bac,immobilier,52.7,sans emploi,1892.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.458,0.3772,0
+8.3,bac,consommation,21.0,CDD,5261.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.57,0.38,0.7321,1
+8.6,bac,consommation,76.8,sans emploi,2902.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.817,0.432,0.8573,1
+8.8,bac,consommation,59.1,CDI,1397.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.048,0.409,0.6602,1
+1.1,aucun,auto,54.1,CDD,2359.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.348,0.037,0.2839,1
+9.4,aucun,consommation,46.4,CDD,800.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.489,0.005,0.3397,0
+3.6,aucun,consommation,25.0,sans emploi,1380.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.0,0.3739,0
+4.5,bac+3,immobilier,64.3,sans emploi,4704.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.966,0.75,0.334,0
+6.7,bac+5,consommation,24.5,indépendant,2601.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.67,0.996,0.885,1
+19.0,bac+5,travaux,79.4,indépendant,5447.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.664,1.0,0.958,1
+2.7,bac,consommation,104.8,CDI,2667.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.059,0.435,0.5274,0
+6.5,bac,auto,47.4,sans emploi,2750.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.765,0.361,0.73,1
+5.4,bac,auto,96.5,CDI,3697.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.049,0.354,0.7983,0
+12.7,bac+3,immobilier,20.4,CDD,800.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.547,0.733,0.7079,1
+5.3,bac+3,immobilier,59.5,CDD,3087.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.037,0.685,0.8722,1
+7.9,bac+3,immobilier,42.6,indépendant,2731.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.777,0.747,0.7368,1
+2.7,bac+3,professionnel,69.7,CDI,4880.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.569,0.791,0.929,1
+14.2,bac,immobilier,7.7,CDI,4151.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.798,0.451,0.9376,1
+1.7,bac+3,travaux,67.2,sans emploi,1213.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.201,0.721,0.4544,1
+9.4,bac+3,immobilier,26.8,indépendant,4539.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.878,0.714,0.898,1
+7.9,bac,immobilier,44.0,CDI,2433.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.267,0.381,0.7552,1
+8.8,bac+5,auto,134.3,CDD,1534.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.275,0.912,0.8282,1
+1.7,aucun,auto,60.8,CDI,3076.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.528,0.06,0.4059,1
+5.2,bac+5,consommation,55.8,sans emploi,2516.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.221,0.897,0.6776,1
+12.2,bac+3,professionnel,52.9,CDI,4954.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.288,0.827,0.8781,1
+20.9,aucun,travaux,84.6,CDI,3277.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.843,0.002,0.7584,0
+6.1,bac+3,immobilier,71.2,CDI,3088.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.806,0.7294,0
+11.5,aucun,consommation,53.3,indépendant,4061.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.656,0.086,0.5166,0
+7.4,bac+3,immobilier,49.1,indépendant,4330.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.264,0.76,0.7743,0
+6.4,bac+3,professionnel,47.0,CDD,3897.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.37,0.704,0.8097,1
+4.7,bac,auto,41.0,indépendant,4787.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.14,0.411,0.6613,0
+6.7,bac+3,auto,16.9,CDI,3652.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.471,0.765,0.9715,1
+10.8,aucun,immobilier,59.9,CDI,3035.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.779,0.0,0.4308,0
+11.4,bac,immobilier,28.7,CDI,4535.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.895,0.415,0.9363,1
+2.1,bac,immobilier,37.7,sans emploi,2673.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.815,0.443,0.5809,1
+4.4,aucun,professionnel,74.2,CDI,2847.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.432,0.037,0.6718,0
+2.6,bac,consommation,41.7,sans emploi,5210.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.555,0.345,0.6515,0
+6.9,bac,professionnel,39.5,CDI,5071.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.638,0.449,0.8393,0
+5.1,bac,immobilier,47.5,CDI,2789.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.521,0.396,0.7836,1
+8.6,bac,consommation,34.5,CDI,2165.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.79,0.351,0.7711,1
+9.0,bac+3,immobilier,132.6,CDI,4848.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.571,0.867,0.9341,1
+0.6,bac,auto,121.7,CDD,3921.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.395,0.473,0.2548,0
+6.6,bac+3,auto,119.8,indépendant,3242.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.025,0.713,0.8007,1
+14.9,bac,immobilier,53.0,CDI,2349.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.854,0.435,0.9048,1
+4.4,bac,consommation,27.4,CDD,3264.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.386,0.438,0.5806,0
+4.3,bac,immobilier,75.5,CDD,2770.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.642,0.47,0.6095,1
+13.2,bac,auto,34.7,sans emploi,1870.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.612,0.436,0.7031,1
+11.8,bac,consommation,79.6,sans emploi,2981.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.66,0.334,0.8139,0
+2.9,bac,immobilier,26.5,CDD,3172.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.5,0.8978,1
+11.0,aucun,professionnel,55.5,sans emploi,2274.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.053,0.5345,1
+3.5,bac,auto,86.6,CDD,4065.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.696,0.375,0.5359,1
+4.3,bac,travaux,36.0,indépendant,4604.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.5,0.349,0.7731,1
+2.8,bac,consommation,35.9,CDD,4158.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.497,0.425,0.7241,0
+2.1,bac+3,consommation,13.5,CDI,2413.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.553,0.786,0.8209,1
+7.2,bac,consommation,27.1,CDD,3858.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.774,0.416,0.62,1
+1.8,bac+5,travaux,52.4,sans emploi,2909.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.729,0.937,0.754,0
+7.5,bac+3,consommation,57.5,CDI,1070.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.469,0.772,0.9143,1
+7.3,bac+5,immobilier,62.9,sans emploi,3742.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.674,0.844,0.6165,0
+5.9,bac+3,immobilier,9.4,sans emploi,3005.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.52,0.719,0.6989,1
+4.6,aucun,consommation,34.8,CDI,6431.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.755,0.0,0.7843,0
+3.9,bac,immobilier,14.9,indépendant,4840.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.163,0.407,0.6798,1
+2.5,aucun,immobilier,50.7,sans emploi,3796.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.768,0.0,0.5794,1
+17.3,bac+3,immobilier,11.4,sans emploi,3149.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.021,0.687,0.7004,0
+5.7,bac,auto,18.6,CDI,3029.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.245,0.436,0.9438,1
+5.6,bac,immobilier,70.5,CDI,1395.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.757,0.43,0.6027,1
+3.0,bac+5,consommation,29.4,CDD,800.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.807,0.861,0.5587,1
+16.1,aucun,consommation,97.0,CDI,1578.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.762,0.0,0.7853,1
+4.1,bac,travaux,64.0,CDI,2733.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.745,0.401,0.6394,0
+8.0,bac+3,auto,36.2,CDI,800.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.989,0.828,0.9208,1
+9.2,aucun,auto,77.4,CDI,2038.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.305,0.02,0.5956,1
+7.3,bac,consommation,38.3,indépendant,2453.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.387,0.374,0.6619,1
+1.7,bac+3,auto,68.0,CDD,2498.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.371,0.715,0.539,0
+10.6,aucun,consommation,26.1,CDD,1874.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.24,0.075,0.5792,0
+4.0,bac,immobilier,80.2,CDD,2322.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.504,0.41,0.535,1
+11.7,bac,professionnel,12.4,indépendant,5213.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.568,0.318,0.9057,1
+6.3,bac+3,immobilier,18.6,CDI,3727.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.486,0.81,0.9069,0
+9.6,aucun,travaux,21.2,CDI,2016.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.621,0.102,0.6279,1
+15.4,bac+5,consommation,28.2,CDI,2704.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.256,0.936,0.8745,1
+10.4,bac+3,immobilier,53.6,CDI,2760.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.442,0.801,0.895,1
+9.7,aucun,consommation,43.2,CDI,1725.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.648,0.0,0.5104,0
+11.0,bac,immobilier,68.5,CDI,1723.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.134,0.405,0.5957,0
+3.3,bac,consommation,87.3,CDI,4215.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.661,0.41,0.8119,1
+12.0,bac+3,consommation,11.2,CDD,2212.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.522,0.757,0.746,1
+5.4,bac,immobilier,93.8,CDD,1267.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.611,0.404,0.7897,1
+5.5,aucun,immobilier,37.7,sans emploi,2740.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.696,0.064,0.4544,0
+7.1,aucun,consommation,118.4,CDD,2965.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.838,0.0,0.5065,1
+5.0,bac+5,immobilier,25.3,indépendant,800.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.542,0.982,0.759,1
+2.8,bac,travaux,8.4,CDI,2743.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.309,0.367,0.8345,1
+6.7,bac+3,consommation,64.4,indépendant,4015.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.608,0.609,0.8096,1
+5.5,bac,consommation,61.9,CDI,3432.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.111,0.414,0.6097,0
+5.4,bac+5,immobilier,19.0,indépendant,5922.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.633,1.0,0.925,1
+6.2,aucun,consommation,20.5,indépendant,4552.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.58,0.023,0.3771,0
+0.6,aucun,professionnel,71.7,indépendant,4829.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.877,0.034,0.2695,0
+5.4,bac+5,immobilier,55.2,CDI,6720.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.567,0.979,0.8711,1
+16.6,bac+5,auto,35.2,CDD,3861.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.167,0.888,0.9247,0
+15.8,bac,immobilier,58.8,sans emploi,3028.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.622,0.449,0.7651,1
+6.9,bac,auto,51.8,CDD,4163.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.596,0.5,0.8288,1
+6.7,bac,consommation,22.2,CDD,2017.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.463,0.474,0.5656,1
+0.4,bac,auto,75.0,indépendant,2951.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.723,0.44,0.7071,1
+4.2,aucun,consommation,66.2,CDI,1893.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.05,0.002,0.43,0
+10.9,bac+3,auto,43.8,CDD,3357.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.484,0.71,0.7447,1
+4.9,bac,immobilier,71.7,indépendant,1887.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.624,0.362,0.7089,1
+13.5,bac+3,immobilier,127.3,CDI,1838.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.478,0.728,0.9054,1
+13.0,aucun,travaux,20.3,CDI,3379.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.678,0.0,0.7635,1
+4.2,aucun,consommation,36.3,sans emploi,2607.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.058,0.002,0.2659,0
+7.3,bac+3,auto,37.5,CDD,800.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.811,0.685,0.7914,0
+17.5,bac,consommation,70.7,indépendant,800.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.195,0.327,0.7482,1
+1.7,bac+3,immobilier,27.9,CDD,1194.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.046,0.698,0.5303,0
+5.0,aucun,immobilier,68.3,indépendant,1564.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.746,0.0,0.3167,0
+1.5,bac+5,immobilier,30.4,indépendant,3380.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.457,0.941,0.8442,1
+3.1,bac+3,professionnel,18.5,CDI,3107.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.371,0.781,0.8184,1
+21.0,bac+3,consommation,45.6,indépendant,4291.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.789,0.684,0.9134,0
+5.0,aucun,consommation,29.9,CDD,3854.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.035,0.0,0.3523,0
+0.9,bac,immobilier,48.6,CDI,4301.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.033,0.446,0.7351,0
+2.7,bac,immobilier,56.3,CDD,3652.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.305,0.4694,1
+1.3,bac,consommation,12.0,CDI,3094.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.923,0.301,0.7663,1
+7.5,bac,auto,32.4,CDD,4339.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.761,0.4,0.7035,0
+9.1,aucun,professionnel,45.6,CDD,4087.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.663,0.005,0.6627,0
+12.1,bac,consommation,71.9,CDD,3327.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.559,0.42,0.4172,1
+10.5,bac,auto,66.5,CDD,4580.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.183,0.373,0.7569,0
+1.8,bac,consommation,23.7,sans emploi,800.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.832,0.354,0.2573,0
+8.7,aucun,professionnel,38.8,indépendant,2393.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.546,0.0,0.359,0
+6.0,bac,auto,58.2,CDD,2372.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.123,0.378,0.4601,0
+13.3,bac,consommation,37.0,CDD,4414.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.262,0.478,0.9291,1
+11.3,bac,professionnel,25.4,CDI,5000.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.22,0.384,0.942,1
+22.8,bac,immobilier,42.1,CDI,800.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.271,0.397,0.9344,1
+2.9,bac,travaux,54.7,indépendant,4776.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.621,0.524,0.7577,1
+2.6,bac+3,immobilier,22.0,CDI,1160.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.143,0.79,0.5563,1
+4.5,bac,consommation,62.2,indépendant,1202.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.415,0.428,0.6442,1
+6.2,bac,consommation,47.4,indépendant,2472.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.795,0.432,0.6838,0
+3.8,bac+5,consommation,63.6,CDD,2355.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.808,0.937,0.7618,1
+3.1,bac,auto,41.4,CDI,800.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.212,0.414,0.6725,0
+8.3,bac+5,consommation,115.9,sans emploi,3710.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.74,0.91,0.7834,1
+4.4,bac+3,immobilier,54.0,indépendant,3751.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.792,0.705,0.8912,1
+3.6,aucun,immobilier,68.1,CDD,4276.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.013,0.0,0.1196,0
+1.8,bac,immobilier,62.0,CDI,2193.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.588,0.416,0.7244,1
+0.5,bac+3,consommation,38.4,indépendant,2745.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.467,0.801,0.6414,0
+16.1,bac+5,auto,51.0,CDI,2757.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.286,1.0,0.9384,1
+15.8,bac,immobilier,28.4,CDD,5163.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.136,0.415,0.836,1
+11.6,aucun,travaux,110.9,CDI,800.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.24,0.043,0.4639,0
+9.8,bac,auto,57.9,sans emploi,1460.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.136,0.357,0.5374,1
+4.1,aucun,auto,24.3,CDI,2808.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.124,0.0,0.507,1
+10.0,bac+3,auto,96.0,indépendant,1280.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.126,0.747,0.7081,0
+2.4,bac,immobilier,39.8,CDI,2438.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.305,0.474,0.6459,1
+7.1,bac+3,consommation,74.1,CDD,2623.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.27,0.661,0.6974,1
+3.4,bac+3,auto,11.7,indépendant,1879.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.356,0.676,0.7188,0
+10.1,bac,immobilier,85.6,indépendant,2890.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.868,0.509,0.8201,1
+18.3,bac,professionnel,56.4,CDI,3679.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.184,0.405,0.8586,1
+2.7,bac+3,travaux,22.9,CDI,2469.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.891,0.766,1
+4.3,bac+3,consommation,55.8,CDI,2166.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.233,0.81,0.9235,1
+7.0,bac+3,travaux,104.3,sans emploi,2568.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.106,0.712,0.6723,0
+1.0,aucun,professionnel,29.0,indépendant,2790.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.125,0.0,0.3035,0
+1.4,bac,auto,28.8,CDI,800.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.67,0.447,0.7434,1
+18.0,aucun,consommation,38.0,sans emploi,3446.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.843,0.068,0.5763,1
+8.4,bac+3,consommation,45.3,CDI,2169.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.795,0.748,0.887,1
+3.9,bac,immobilier,77.1,indépendant,4566.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.713,0.382,0.6483,1
+6.5,bac,immobilier,58.4,CDD,3627.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.689,0.446,0.5288,0
+4.5,aucun,immobilier,38.0,sans emploi,4438.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.459,0.0,0.4344,0
+7.2,bac,consommation,52.4,CDD,1385.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.663,0.375,0.5919,1
+4.6,bac+3,consommation,114.5,indépendant,2280.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.829,0.75,0.7854,0
+6.1,aucun,consommation,64.8,sans emploi,1061.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.426,0.055,0.2632,0
+10.7,aucun,auto,40.8,CDI,1813.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.045,0.0,0.894,1
+10.2,bac+3,immobilier,37.3,sans emploi,4553.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.856,0.711,0.7945,1
+17.3,bac+3,auto,50.4,sans emploi,4882.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.615,0.64,0.6631,1
+8.8,aucun,auto,76.5,sans emploi,1193.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.088,0.0,0.1406,0
+6.8,bac,professionnel,26.2,CDI,2158.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.135,0.406,0.8213,1
+19.0,bac+5,travaux,70.2,CDI,2693.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.702,1.0,0.9869,1
+5.6,bac+3,professionnel,40.3,CDD,3620.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.111,0.652,0.6082,0
+0.6,bac,travaux,44.3,indépendant,800.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.813,0.364,0.773,1
+11.7,bac,professionnel,169.0,indépendant,800.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.769,0.347,0.8431,1
+8.0,bac,auto,65.9,sans emploi,3485.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.628,0.423,0.6039,0
+6.5,aucun,immobilier,30.6,CDD,800.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.269,0.0,0.3407,0
+11.9,bac+3,immobilier,56.3,CDI,2174.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.903,0.749,0.9414,1
+4.6,aucun,auto,78.8,indépendant,3027.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.084,0.0,0.4921,1
+0.6,aucun,immobilier,66.4,CDI,3382.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.199,0.021,0.494,0
+12.1,bac+3,immobilier,7.1,CDI,2602.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.492,0.71,0.9103,1
+3.8,bac+5,professionnel,43.1,CDI,2288.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.585,1.0,0.8954,0
+2.8,bac+3,immobilier,57.8,sans emploi,3982.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.813,0.782,0.9011,1
+0.7,bac,professionnel,55.0,CDD,3199.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.699,0.484,0.6444,1
+11.4,bac,consommation,32.3,indépendant,1894.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.112,0.31,0.7839,1
+0.3,bac,consommation,67.1,indépendant,2853.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.803,0.415,0.7116,1
+15.3,bac,consommation,85.8,CDD,3336.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.076,0.351,0.7257,1
+5.0,bac,auto,12.3,sans emploi,5206.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.652,0.34,0.6646,0
+11.7,bac,consommation,11.3,sans emploi,3901.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.002,0.394,0.7647,1
+9.0,bac,immobilier,56.0,indépendant,4500.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.263,0.461,0.8048,1
+21.4,bac+3,professionnel,70.5,sans emploi,1945.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.484,0.73,0.8961,1
+8.8,bac+5,auto,29.1,indépendant,2066.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.139,0.964,0.804,1
+14.9,aucun,immobilier,7.5,indépendant,2470.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.261,0.035,0.762,1
+4.2,bac,consommation,43.6,sans emploi,2599.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.643,0.288,0.5134,1
+1.4,aucun,consommation,55.5,indépendant,1389.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.466,0.0,0.331,0
+13.0,bac,auto,36.0,indépendant,4572.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.359,0.9377,1
+1.4,bac,consommation,80.0,CDI,4037.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.275,0.404,0.4312,0
+11.3,aucun,immobilier,53.4,indépendant,2372.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.469,0.0,0.7153,1
+2.5,bac+3,consommation,26.9,indépendant,3698.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.765,0.693,0.7534,1
+8.2,bac,immobilier,29.0,CDD,3112.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.192,0.391,0.6731,1
+21.6,bac+5,immobilier,44.2,indépendant,3808.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.242,1.0,0.9899,1
+10.7,aucun,immobilier,34.4,CDI,918.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.43,0.027,0.5242,1
+5.6,aucun,auto,10.7,sans emploi,2596.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.933,0.007,0.4434,1
+9.1,bac,auto,50.5,CDI,2719.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.601,0.386,0.8226,1
+4.3,aucun,auto,29.5,sans emploi,3673.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.547,0.02,0.2916,1
+27.1,bac,immobilier,33.1,CDI,1920.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.169,0.441,0.9579,1
+3.6,bac+5,immobilier,20.2,indépendant,800.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.079,0.972,0.718,1
+6.1,aucun,auto,105.9,indépendant,1286.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.178,0.0,0.4861,1
+10.0,aucun,immobilier,63.5,sans emploi,2715.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.709,0.058,0.3057,0
+8.7,bac,consommation,121.5,CDI,2889.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.571,0.345,0.5597,1
+9.4,bac,professionnel,35.9,sans emploi,5157.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.49,0.5887,0
+4.4,bac,auto,65.8,indépendant,3616.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.319,0.333,0.3702,1
+5.4,bac,professionnel,51.1,indépendant,2914.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.827,0.383,0.8733,1
+12.6,bac+3,immobilier,27.7,indépendant,2755.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.318,0.652,0.7175,1
+12.2,aucun,immobilier,35.6,CDI,4346.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.856,0.109,0.732,1
+8.8,bac,consommation,63.5,indépendant,1974.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.743,0.375,0.7958,1
+16.2,bac+3,consommation,20.1,CDI,2604.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.21,0.775,0.9166,0
+13.0,bac+3,travaux,80.5,CDI,1275.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.148,0.781,0.7548,1
+11.9,bac,immobilier,48.4,CDD,4786.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.238,0.405,0.8996,0
+1.3,bac,consommation,74.2,indépendant,3349.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.384,0.3329,0
+8.7,aucun,auto,55.6,CDI,1809.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.143,0.0,0.531,1
+7.6,aucun,auto,12.4,CDI,2640.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.419,0.0,0.6813,1
+17.5,aucun,immobilier,43.1,CDI,3514.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.539,0.003,0.8709,1
+5.9,bac+3,professionnel,81.6,CDI,2449.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.613,0.801,0.9038,0
+7.2,bac,immobilier,48.0,CDD,2052.0,Auvergne-Rhône-Alpes,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.672,0.452,0.5857,0
+2.5,bac+3,travaux,43.8,CDI,1884.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.368,0.865,0.803,1
+3.0,aucun,consommation,47.9,sans emploi,3275.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.683,0.0,0.3262,1
+17.6,bac+3,consommation,10.0,CDI,2299.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.218,0.841,0.9717,1
+9.3,bac+3,consommation,86.6,CDI,2165.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.006,0.745,0.7103,1
+21.6,aucun,travaux,5.8,sans emploi,930.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.501,0.038,0.911,1
+5.8,aucun,immobilier,97.5,CDI,2909.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.145,0.0,0.3885,1
+1.7,aucun,immobilier,34.2,indépendant,2546.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.803,0.0,0.4954,1
+5.1,bac+3,consommation,58.1,sans emploi,2350.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.763,0.691,0.5604,0
+4.4,aucun,auto,9.2,sans emploi,3078.0,Normandie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.467,0.07,0.2678,0
+10.9,bac,immobilier,70.0,CDD,3847.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.837,0.409,0.6792,1
+10.6,bac,immobilier,62.9,CDI,3782.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.458,0.475,0.7487,1
+9.7,bac+3,auto,60.5,indépendant,3574.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.311,0.663,0.7742,0
+26.1,bac,immobilier,8.8,sans emploi,2463.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.135,0.452,0.8009,1
+15.5,bac,immobilier,25.1,sans emploi,2006.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.766,0.367,0.8457,1
+3.2,bac+5,professionnel,55.8,CDI,1339.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.723,1.0,0.8524,1
+13.2,aucun,auto,85.2,indépendant,1970.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.011,0.3722,0
+6.8,bac+3,professionnel,22.4,CDI,2828.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.389,0.833,0.8793,0
+5.6,aucun,professionnel,22.9,CDI,1699.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.524,0.013,0.7501,1
+16.8,bac,immobilier,53.5,CDD,2934.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.27,0.363,0.7867,1
+3.0,bac+3,consommation,160.1,CDI,1448.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.289,0.844,0.7958,1
+12.6,bac+3,consommation,28.1,CDI,800.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.311,0.887,0.8136,1
+11.3,bac+3,consommation,33.9,CDI,3947.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.656,0.771,0.8829,1
+2.9,bac,immobilier,30.5,indépendant,2136.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.758,0.308,0.4849,1
+1.3,bac,immobilier,40.3,CDI,1628.0,Bourgogne-Franche-Comté,Je souhaite simplement obtenir ce financement rapidement.,0.164,0.425,0.7881,1
+6.2,bac,immobilier,89.3,indépendant,1269.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.582,0.383,0.7364,1
+14.3,bac,consommation,41.8,CDI,3392.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.864,0.393,0.8566,1
+8.7,bac,professionnel,169.3,sans emploi,4725.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.85,0.428,0.5913,1
+17.2,bac,consommation,46.9,CDI,2236.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.168,0.377,0.7814,1
+8.3,bac,consommation,94.5,indépendant,2498.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.718,0.387,0.6264,0
+18.0,bac,professionnel,35.6,CDI,4300.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.721,0.395,0.9475,1
+4.0,bac,consommation,17.0,CDI,800.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.191,0.473,0.6646,1
+9.7,aucun,immobilier,41.7,CDI,5554.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.84,0.002,0.9284,1
+4.8,bac+3,travaux,61.1,CDI,6222.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.153,0.738,0.9159,1
+6.1,bac,auto,25.2,CDI,800.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.06,0.34,0.8121,1
+7.1,aucun,immobilier,85.7,indépendant,2663.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.612,0.007,0.6231,1
+8.7,bac+3,auto,31.6,CDD,1793.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.685,0.644,0.7739,0
+3.6,bac+3,professionnel,20.2,CDI,2429.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.289,0.722,0.8878,0
+9.3,aucun,immobilier,150.6,indépendant,2214.0,Grand Est,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.483,0.032,0.481,1
+6.9,aucun,auto,24.3,indépendant,3936.0,Pays de la Loire,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.37,0.034,0.7942,0
+1.8,aucun,immobilier,30.9,CDI,2642.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.583,0.0,0.6269,0
+1.1,aucun,immobilier,67.4,indépendant,1525.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.735,0.015,0.467,1
+14.3,bac+3,immobilier,34.8,CDI,2559.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.206,0.809,0.925,1
+5.9,bac+5,consommation,20.7,CDI,3521.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.642,1.0,0.9806,1
+1.6,aucun,travaux,28.8,indépendant,1143.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.19,0.03,0.1796,1
+19.9,bac+3,immobilier,126.3,sans emploi,800.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.087,0.57,0.9119,0
+10.0,aucun,immobilier,62.5,sans emploi,5590.0,Occitanie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.658,0.0,0.4781,0
+8.5,bac,immobilier,70.2,sans emploi,1901.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.028,0.426,0.2896,1
+3.3,bac+3,immobilier,51.9,indépendant,2608.0,Normandie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.888,0.679,0.736,1
+1.8,bac,consommation,57.6,CDI,2243.0,Nouvelle-Aquitaine,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.666,0.402,0.4989,0
+7.6,aucun,consommation,33.0,CDI,3567.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.756,0.038,0.8052,1
+6.6,bac,consommation,47.8,CDI,5282.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.075,0.404,0.6167,0
+2.5,bac+5,auto,8.1,CDI,3612.0,Nouvelle-Aquitaine,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.5,1.0,0.9296,1
+2.4,bac,consommation,78.4,CDI,800.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.046,0.456,0.7546,1
+2.3,aucun,immobilier,32.8,indépendant,862.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.501,0.0,0.3071,0
+2.2,aucun,immobilier,18.2,CDI,2241.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.148,0.0,0.4729,0
+3.9,bac,professionnel,49.6,CDI,2424.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.785,0.257,0.5809,0
+8.5,bac,consommation,38.4,CDD,800.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.132,0.384,0.515,1
+9.6,bac+3,professionnel,76.7,indépendant,3947.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.753,0.632,0.966,1
+6.4,bac+3,professionnel,42.3,sans emploi,1279.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.879,0.711,0.8324,1
+7.4,bac+3,consommation,28.4,CDI,4891.0,Pays de la Loire,Je souhaite simplement obtenir ce financement rapidement.,0.045,0.808,0.8715,1
+9.9,bac+3,professionnel,43.0,indépendant,5349.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.886,0.735,0.8782,1
+0.8,aucun,auto,101.0,CDI,2452.0,Nouvelle-Aquitaine,Je souhaite simplement obtenir ce financement rapidement.,0.096,0.07,0.4021,0
+7.8,bac,immobilier,78.3,indépendant,3415.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.94,0.399,0.7964,1
+16.0,bac,immobilier,62.4,CDI,1075.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.726,0.514,0.88,1
+5.7,bac,immobilier,80.3,CDI,3673.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.17,0.412,0.7698,1
+13.9,bac+5,immobilier,65.4,CDD,2103.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.769,0.834,0.8458,1
+5.8,bac+3,auto,23.0,CDI,1278.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.177,0.772,0.7392,1
+10.4,bac+5,consommation,70.6,CDI,2395.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.56,0.981,0.9471,1
+8.4,bac,consommation,86.2,sans emploi,2148.0,Grand Est,Je souhaite simplement obtenir ce financement rapidement.,0.141,0.43,0.3399,1
+2.3,bac,consommation,89.1,CDI,2345.0,Bourgogne-Franche-Comté,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.288,0.353,0.7339,1
+2.8,bac,immobilier,19.4,indépendant,4130.0,Bourgogne-Franche-Comté,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.78,0.385,0.761,0
+18.0,aucun,consommation,31.0,indépendant,1701.0,Ile-de-France,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.64,0.0,0.4942,1
+12.0,aucun,auto,27.8,CDI,5229.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.454,0.0,0.7916,1
+6.1,bac,immobilier,35.4,indépendant,945.0,Normandie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.42,0.441,0.4169,0
+5.5,aucun,immobilier,58.4,CDI,5062.0,Pays de la Loire,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.759,0.032,0.7672,1
+3.3,bac+5,auto,48.8,CDD,1377.0,Ile-de-France,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.712,0.958,0.7978,0
+8.9,aucun,immobilier,48.8,CDI,2799.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.735,0.0,0.8798,0
+3.6,aucun,travaux,15.5,CDI,2114.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.654,0.06,0.8003,1
+5.0,bac+3,consommation,30.2,CDI,2319.0,Bourgogne-Franche-Comté,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.834,0.732,0.8223,1
+3.9,aucun,consommation,93.1,sans emploi,3922.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.776,0.0,0.1493,0
+11.5,bac+5,immobilier,85.9,CDD,4900.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.356,0.839,0.7947,0
+5.9,bac+3,travaux,41.8,sans emploi,4467.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.178,0.7,0.4985,1
+7.4,aucun,consommation,70.7,CDD,2233.0,Occitanie,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.776,0.06,0.7716,0
+2.3,bac+3,immobilier,55.1,CDD,3058.0,Occitanie,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.443,0.67,0.6851,1
+3.9,bac,consommation,75.5,indépendant,1705.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.15,0.376,0.672,1
+7.5,bac+3,auto,72.6,sans emploi,1412.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.137,0.689,0.5788,1
+1.4,bac+3,auto,44.1,indépendant,1195.0,Ile-de-France,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.175,0.729,0.6357,0
+5.6,bac+3,immobilier,62.6,indépendant,2187.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.001,0.676,0.6865,1
+6.6,bac,auto,57.4,CDD,3149.0,Occitanie,Je souhaite simplement obtenir ce financement rapidement.,0.0,0.373,0.6888,1
+2.0,bac,immobilier,44.9,indépendant,800.0,Nouvelle-Aquitaine,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.866,0.333,0.6821,0
+13.5,bac+3,immobilier,38.7,CDI,2735.0,Grand Est,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.797,0.771,0.9011,1
+8.6,bac+5,immobilier,116.1,indépendant,4922.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.078,1.0,0.9355,1
+5.9,bac,professionnel,44.9,CDI,4371.0,Grand Est,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.153,0.405,0.7091,1
+3.7,bac+3,immobilier,68.0,sans emploi,1981.0,Pays de la Loire,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.583,0.663,0.5779,0
+1.3,bac,auto,110.9,indépendant,844.0,Ile-de-France,Je souhaite simplement obtenir ce financement rapidement.,0.053,0.462,0.1445,0
+12.8,bac+3,auto,62.5,sans emploi,3444.0,Grand Est,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.617,0.671,0.8618,0
+4.6,bac+5,travaux,60.8,indépendant,800.0,Auvergne-Rhône-Alpes,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.511,1.0,0.8489,0
+1.7,aucun,consommation,45.1,CDD,4354.0,Normandie,Je souhaite simplement obtenir ce financement rapidement.,0.138,0.07,0.354,0
+3.6,aucun,professionnel,58.0,CDI,2501.0,Auvergne-Rhône-Alpes,Je souhaite simplement obtenir ce financement rapidement.,0.273,0.003,0.4381,1
+9.3,bac,immobilier,36.6,sans emploi,5364.0,Auvergne-Rhône-Alpes,"Mon projet est financièrement solide, avec un apport personnel et des revenus réguliers permettant un remboursement stable sur la durée.",0.816,0.325,0.6623,0
+8.0,bac,immobilier,182.1,indépendant,800.0,Auvergne-Rhône-Alpes,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.377,0.514,0.6414,1
+2.5,bac,consommation,15.8,CDI,4085.0,Occitanie,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.222,0.419,0.8026,0
+14.4,aucun,auto,40.4,CDI,2659.0,Pays de la Loire,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.368,0.0,0.8028,1
+1.7,bac,travaux,63.2,CDI,2337.0,Normandie,Je dispose d'une épargne de précaution et souhaite investir dans ce projet en garantissant un remboursement sans risque pour ma situation.,0.643,0.448,0.7051,1
+16.4,bac,travaux,60.8,indépendant,882.0,Ile-de-France,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.374,0.435,0.8782,1
+7.7,bac,auto,36.5,CDD,3634.0,Nouvelle-Aquitaine,"Sans historique bancaire particulier, je sollicite ce crédit pour un projet personnel.",0.289,0.466,0.671,1
+4.9,bac+3,professionnel,11.4,sans emploi,3747.0,Bourgogne-Franche-Comté,"Mon dossier s'appuie sur un patrimoine existant et une prévoyance financière solide, gage de stabilité pour ce nouveau crédit.",0.44,0.667,0.6797,0

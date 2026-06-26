@@ -40,7 +40,7 @@ SCORING = {
 }
 
 
-def load_data(path: str = "data/raw/candidatures_fermes.csv") -> pd.DataFrame:
+def load_data(path: str = "data/raw/demandes_credit.csv") -> pd.DataFrame:
     return pd.read_csv(path)
 
 
