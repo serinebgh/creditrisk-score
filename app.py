@@ -1,4 +1,4 @@
-"""CreditRisk Score — interface de démonstration Streamlit, niveau site bancaire.
+"""CreditRisk Score — interface de démonstration Streamlit, style sobre bancaire.
 
 Saisie d'un profil de demande de crédit et affichage du score de réussite de
 remboursement prédit, des facteurs explicatifs et d'une recommandation. Tout
@@ -10,196 +10,171 @@ from src.features import SITUATION_WEIGHT
 from src.generate_data import NIVEAUX_ETUDE, TYPES_CREDIT, REGIONS
 from src.predict import score_credit
 
-st.set_page_config(page_title="CreditRisk Score", page_icon="🏦", layout="wide")
-
-FACTOR_ICONS = {
-    "Ancienneté professionnelle": "💼",
-    "Adéquation profil / capacité de remboursement": "🎯",
-    "Situation professionnelle": "🧾",
-    "Qualité du dossier": "📄",
-    "Capacité de remboursement (revenu / montant)": "💶",
-}
+st.set_page_config(page_title="CreditRisk Score", page_icon=None, layout="wide")
 
 st.markdown(
     """
     <style>
     :root {
-        --bn-green: #00854A;
-        --bn-green-dark: #00643A;
-        --bn-ink: #1C1F24;
-        --bn-grey: #6B7280;
-        --bn-bg: #F3F5F4;
-        --bn-border: #E3E7E5;
+        --ink: #16212E;
+        --ink-soft: #4A5A6A;
+        --muted: #8A95A1;
+        --line: #E2E6EA;
+        --bg: #FAFBFC;
+        --accent: #16212E;
+        --accent-2: #9B8348;
+        --ok: #2E6B4F;
+        --warn: #8A6A1E;
+        --risk: #9B3B34;
     }
     html, body, [class*="css"] {
-        font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-family: Georgia, "Times New Roman", -apple-system, "Segoe UI", Helvetica, Arial, serif;
     }
-    .stApp { background-color: var(--bn-bg); }
+    .stApp { background-color: var(--bg); }
     #MainMenu, footer, header {visibility: hidden;}
-    .block-container { padding-top: 1.2rem; max-width: 1180px; }
+    .block-container { padding-top: 0; max-width: 1140px; }
 
-    /* ---- Navbar ---- */
-    .navbar {
-        background: #FFFFFF;
-        border-bottom: 1px solid var(--bn-border);
-        margin: -1.2rem -1rem 0 -1rem;
-        padding: 14px 40px;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-    .navbar-left { display: flex; align-items: center; gap: 12px; }
-    .navbar-logo {
-        width: 34px; height: 34px; border-radius: 8px;
-        background: var(--bn-green);
-        display: flex; align-items: center; justify-content: center;
-        color: white; font-weight: 800; font-size: 16px;
-    }
-    .navbar-title { font-weight: 700; font-size: 17px; color: var(--bn-ink); }
-    .navbar-sub { font-size: 11px; color: var(--bn-grey); margin-top: -2px; }
-    .navbar-links { display: flex; gap: 28px; font-size: 13.5px; color: var(--bn-grey); }
-    .navbar-links span.active { color: var(--bn-ink); font-weight: 600; border-bottom: 2px solid var(--bn-green); padding-bottom: 18px; }
-
-    /* ---- Hero ---- */
-    .hero {
-        background: linear-gradient(120deg, #00643A 0%, #00854A 55%, #00A65C 100%);
-        border-radius: 14px;
-        padding: 30px 40px;
-        color: white;
-        margin: 22px 0 26px 0;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-    }
-    .hero h1 { font-size: 25px; margin: 0 0 4px 0; font-weight: 700; }
-    .hero p { margin: 0; font-size: 14px; color: #D9F2E4; max-width: 520px; }
-    .hero-pill {
-        background: rgba(255,255,255,0.14);
-        border: 1px solid rgba(255,255,255,0.3);
-        border-radius: 20px;
-        padding: 7px 16px;
+    /* ---- Top bar ---- */
+    .topbar {
+        background: var(--ink);
+        margin: 0 -1rem 0 -1rem;
+        padding: 10px 40px;
+        color: #C9D1D9;
         font-size: 12px;
-        font-weight: 600;
-        white-space: nowrap;
+        letter-spacing: 0.3px;
+        display: flex;
+        justify-content: space-between;
     }
 
-    .breadcrumb { font-size: 12.5px; color: var(--bn-grey); margin-bottom: 4px; }
-    .breadcrumb b { color: var(--bn-ink); }
+    /* ---- Header ---- */
+    .site-header {
+        background: #FFFFFF;
+        border-bottom: 1px solid var(--line);
+        margin: 0 -1rem 0 -1rem;
+        padding: 22px 40px 18px 40px;
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+    }
+    .brand { font-size: 21px; font-weight: 400; color: var(--ink); letter-spacing: 0.2px; }
+    .brand b { font-weight: 700; }
+    .nav-links { display: flex; gap: 30px; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .nav-links span { font-size: 13px; color: var(--ink-soft); padding-bottom: 4px; }
+    .nav-links span.active { color: var(--ink); border-bottom: 1px solid var(--accent-2); }
+
+    .page-title-row {
+        margin: 26px 0 22px 0;
+        font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .page-eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 1.2px;
+        font-size: 11px;
+        color: var(--accent-2);
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+    .page-title { font-size: 24px; font-weight: 600; color: var(--ink); margin: 0; font-family: Georgia, serif; }
+    .page-subtitle { font-size: 13.5px; color: var(--ink-soft); margin-top: 4px; max-width: 640px; font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
 
     /* ---- Cards ---- */
     .card {
         background: white;
-        border-radius: 12px;
-        padding: 22px 26px;
-        box-shadow: 0 1px 2px rgba(16,24,40,0.04), 0 1px 6px rgba(16,24,40,0.04);
-        border: 1px solid var(--bn-border);
+        border: 1px solid var(--line);
+        padding: 24px 28px;
         margin-bottom: 18px;
+        font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
     }
     .card h3 {
-        margin: 0 0 16px 0;
-        color: var(--bn-ink);
-        font-size: 15.5px;
-        font-weight: 700;
-        padding-bottom: 12px;
-        border-bottom: 1px solid var(--bn-border);
-        display: flex; align-items: center; gap: 8px;
-    }
-    .section-eyebrow {
-        text-transform: uppercase;
-        letter-spacing: 0.8px;
-        font-size: 11px;
-        font-weight: 700;
-        color: var(--bn-green-dark);
-        margin-bottom: 4px;
-    }
-
-    /* ---- Score gauge ---- */
-    .gauge-wrap { display: flex; justify-content: center; padding: 6px 0 8px 0; }
-    .gauge {
-        width: 168px; height: 168px;
-        border-radius: 50%;
-        display: flex; align-items: center; justify-content: center;
-        position: relative;
-    }
-    .gauge-inner {
-        width: 128px; height: 128px;
-        background: white;
-        border-radius: 50%;
-        display: flex; flex-direction: column; align-items: center; justify-content: center;
-    }
-    .gauge-value { font-size: 30px; font-weight: 800; line-height: 1; }
-    .gauge-caption { font-size: 10.5px; color: var(--bn-grey); margin-top: 4px; letter-spacing: 0.3px; }
-
-    .score-tag {
-        display: block;
-        margin: 14px auto 0 auto;
-        width: fit-content;
-        padding: 5px 16px;
-        border-radius: 20px;
+        margin: 0 0 18px 0;
+        color: var(--ink);
         font-size: 12.5px;
         font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--line);
     }
-    .score-sub { text-align: center; font-size: 12px; color: var(--bn-grey); margin-top: 10px; }
+    .subsection-label {
+        text-transform: uppercase;
+        letter-spacing: 0.7px;
+        font-size: 10.5px;
+        font-weight: 700;
+        color: var(--muted);
+        margin: 0 0 6px 0;
+    }
+
+    /* ---- Score ---- */
+    .score-row { display: flex; align-items: flex-end; gap: 14px; margin-bottom: 6px; }
+    .score-value { font-size: 44px; font-weight: 700; line-height: 1; font-family: Georgia, serif; }
+    .score-of { font-size: 13px; color: var(--muted); padding-bottom: 6px; }
+    .score-bar-bg { background: #EEF0F2; height: 4px; margin: 14px 0 10px 0; }
+    .score-bar-fill { height: 100%; }
+    .score-tag {
+        display: inline-block;
+        padding: 3px 10px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+        border: 1px solid currentColor;
+    }
+    .score-caption { font-size: 12.5px; color: var(--ink-soft); margin-top: 12px; }
 
     /* ---- Factors ---- */
-    .factor { margin-bottom: 14px; }
-    .factor:last-child { margin-bottom: 0; }
-    .factor-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; }
-    .factor-name { font-weight: 600; color: var(--bn-ink); font-size: 13.5px; }
-    .factor-pct { font-weight: 700; color: var(--bn-green-dark); font-size: 13px; }
-    .factor-detail { color: var(--bn-grey); font-size: 12px; margin-top: 3px; }
-    .factor-bar-bg { background: #EEF1F0; border-radius: 6px; height: 6px; overflow: hidden; }
-    .factor-bar-fill { background: linear-gradient(90deg, #00854A, #00A65C); height: 100%; border-radius: 6px; }
+    .factor { padding: 11px 0; border-bottom: 1px solid #EFF1F3; }
+    .factor:last-child { border-bottom: none; padding-bottom: 0; }
+    .factor-top { display: flex; justify-content: space-between; align-items: baseline; }
+    .factor-name { font-weight: 600; color: var(--ink); font-size: 13px; }
+    .factor-pct { font-weight: 700; color: var(--ink); font-size: 13px; font-family: Georgia, serif; }
+    .factor-detail { color: var(--muted); font-size: 12px; margin-top: 3px; }
+    .factor-bar-bg { background: #EEF0F2; height: 3px; margin-top: 7px; }
+    .factor-bar-fill { background: var(--ink); height: 100%; }
 
     /* ---- Recommendation ---- */
     .reco-box {
-        background: #F2F9F5;
-        border-left: 4px solid var(--bn-green);
-        padding: 14px 18px;
-        border-radius: 8px;
+        border-left: 2px solid var(--accent-2);
+        padding: 4px 0 4px 16px;
         font-size: 13.5px;
-        line-height: 1.65;
-        color: var(--bn-ink);
+        line-height: 1.7;
+        color: var(--ink);
         white-space: pre-line;
     }
 
-    .placeholder-card {
-        text-align: center;
-        padding: 40px 20px;
-        color: var(--bn-grey);
-    }
-    .placeholder-icon { font-size: 36px; margin-bottom: 10px; }
+    .placeholder-card { padding: 50px 10px; color: var(--muted); text-align: center; font-size: 13.5px; }
 
-    /* ---- Footer ---- */
-    .bn-footer {
-        margin-top: 28px;
-        border-top: 1px solid var(--bn-border);
-        padding-top: 18px;
-        font-size: 11.5px;
-        color: var(--bn-grey);
-        text-align: center;
+    .legal-footer {
+        margin-top: 30px;
+        border-top: 1px solid var(--line);
+        padding: 18px 0 30px 0;
+        font-size: 11px;
+        color: var(--muted);
         line-height: 1.7;
+        font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
     }
 
     /* ---- Streamlit widget tweaks ---- */
     div[data-testid="stFormSubmitButton"] button {
-        background-color: var(--bn-green);
+        background-color: var(--ink);
         color: white;
-        border-radius: 8px;
-        font-weight: 700;
+        border-radius: 0;
+        font-weight: 600;
+        font-size: 13px;
         padding: 0.55rem 1.8rem;
         border: none;
-        width: 100%;
+        letter-spacing: 0.3px;
     }
     div[data-testid="stFormSubmitButton"] button:hover {
-        background-color: var(--bn-green-dark);
+        background-color: #2A3B4D;
         color: white;
     }
-    .stTextArea textarea, .stNumberInput input, div[data-baseweb="select"] {
-        border-radius: 8px !important;
+    .stTextArea textarea, .stNumberInput input, div[data-baseweb="select"] > div {
+        border-radius: 2px !important;
+        border-color: var(--line) !important;
     }
-    label { font-size: 13px !important; font-weight: 600 !important; color: var(--bn-ink) !important; }
-    section[data-testid="stSidebar"] { background-color: #FFFFFF; border-right: 1px solid var(--bn-border); }
+    label { font-size: 12.5px !important; font-weight: 600 !important; color: var(--ink) !important; }
+    section[data-testid="stSidebar"] { background-color: #FFFFFF; border-right: 1px solid var(--line); }
+    section[data-testid="stSidebar"] * { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
     </style>
     """,
     unsafe_allow_html=True,
@@ -207,67 +182,51 @@ st.markdown(
 
 st.markdown(
     """
-    <div class="navbar">
-        <div class="navbar-left">
-            <div class="navbar-logo">B</div>
-            <div>
-                <div class="navbar-title">Banque Démo — Espace Conseiller</div>
-                <div class="navbar-sub">Plateforme interne d'analyse crédit</div>
-            </div>
-        </div>
-        <div class="navbar-links">
+    <div class="topbar"><span>Espace Conseiller</span><span>Session démonstration</span></div>
+    <div class="site-header">
+        <div class="brand"><b>BANQUE</b> DÉMO</div>
+        <div class="nav-links">
             <span>Comptes</span>
             <span>Épargne</span>
             <span class="active">Crédits</span>
             <span>Assurance</span>
         </div>
     </div>
-    <div class="breadcrumb">Espace Conseiller&nbsp;&nbsp;›&nbsp;&nbsp;Crédits&nbsp;&nbsp;›&nbsp;&nbsp;<b>CreditRisk Score</b></div>
-    """,
-    unsafe_allow_html=True,
-)
-
-st.markdown(
-    """
-    <div class="hero">
-        <div>
-            <h1>🏦 CreditRisk Score</h1>
-            <p>Module d'aide à la décision pour l'instruction des demandes de crédit —
-            estimation de la probabilité de remboursement à partir du dossier client.</p>
+    <div class="page-title-row">
+        <div class="page-eyebrow">Instruction de dossier</div>
+        <h1 class="page-title">CreditRisk Score</h1>
+        <div class="page-subtitle">
+            Module d'aide à la décision estimant la probabilité de remboursement
+            d'une demande de crédit à partir du profil de l'emprunteur.
         </div>
-        <div class="hero-pill">⚙️ Démo locale · Modèle ML interne</div>
     </div>
     """,
     unsafe_allow_html=True,
 )
 
 with st.sidebar:
-    st.markdown("#### À propos du module")
+    st.markdown("**À propos du module**")
     st.write(
-        "**CreditRisk Score** estime la probabilité de remboursement réussi "
+        "CreditRisk Score estime la probabilité de remboursement réussi "
         "d'une demande de crédit à partir du profil de l'emprunteur, à l'aide "
         "d'un modèle Random Forest entraîné localement."
     )
     st.markdown("---")
-    st.markdown("#### Modèle utilisé")
+    st.markdown("**Modèle utilisé**")
     st.write("Random Forest · scikit-learn")
     st.write("Entraîné sur données synthétiques")
     st.markdown("---")
-    st.warning(
-        "⚠️ Outil de démonstration. Les données d'entraînement sont "
-        "synthétiques — ne remplace pas une analyse crédit réelle ni une "
-        "décision réglementaire."
+    st.caption(
+        "Outil de démonstration. Les données d'entraînement sont synthétiques — "
+        "ne remplace pas une analyse crédit réelle ni une décision réglementaire."
     )
 
 col_form, col_result = st.columns([1.15, 1], gap="large")
 
 with col_form:
-    st.markdown(
-        '<div class="card"><h3>📋 Dossier de demande de crédit</h3>',
-        unsafe_allow_html=True,
-    )
+    st.markdown('<div class="card"><h3>Dossier de demande</h3>', unsafe_allow_html=True)
     with st.form("profile_form"):
-        st.markdown('<div class="section-eyebrow">Profil emprunteur</div>', unsafe_allow_html=True)
+        st.markdown('<p class="subsection-label">Profil emprunteur</p>', unsafe_allow_html=True)
         c1, c2 = st.columns(2)
         with c1:
             anciennete_emploi_annees = st.number_input("Ancienneté professionnelle (années)", 0.0, 40.0, 5.0, 0.5)
@@ -278,7 +237,7 @@ with col_form:
             region = st.selectbox("Région", REGIONS)
 
         st.markdown(
-            '<div class="section-eyebrow" style="margin-top:10px;">Projet de financement</div>',
+            '<p class="subsection-label" style="margin-top:14px;">Projet de financement</p>',
             unsafe_allow_html=True,
         )
         c3, c4 = st.columns(2)
@@ -306,10 +265,8 @@ with col_result:
         st.markdown(
             """
             <div class="card placeholder-card">
-                <div class="placeholder-icon">📊</div>
-                <div style="font-weight:600; color:#1C1F24; margin-bottom:4px;">Aucune analyse en cours</div>
-                <div style="font-size:13px;">Complétez le dossier à gauche puis cliquez sur
-                <b>Analyser le dossier</b> pour obtenir le score de risque.</div>
+                Complétez le dossier à gauche puis cliquez sur
+                <strong>Analyser le dossier</strong> pour obtenir le score.
             </div>
             """,
             unsafe_allow_html=True,
@@ -340,27 +297,23 @@ with col_result:
         score = result["score"]
 
         if score >= 0.7:
-            color, tag_bg, tag_text = "#00854A", "#E3F5EA", "Risque faible"
+            color, tag_text = "var(--ok)", "Risque faible"
         elif score >= 0.45:
-            color, tag_bg, tag_text = "#B8860B", "#FBF1DA", "Risque modéré"
+            color, tag_text = "var(--warn)", "Risque modéré"
         else:
-            color, tag_bg, tag_text = "#C5221F", "#FBE7E6", "Risque élevé"
+            color, tag_text = "var(--risk)", "Risque élevé"
 
-        gauge_deg = round(score * 360)
         st.markdown(
             f"""
             <div class="card">
-                <h3>🧮 Score de risque</h3>
-                <div class="gauge-wrap">
-                    <div class="gauge" style="background: conic-gradient({color} {gauge_deg}deg, #EAEFEC {gauge_deg}deg 360deg);">
-                        <div class="gauge-inner">
-                            <div class="gauge-value" style="color:{color};">{score:.0%}</div>
-                            <div class="gauge-caption">REMBOURSEMENT</div>
-                        </div>
-                    </div>
+                <h3>Score de risque</h3>
+                <div class="score-row">
+                    <div class="score-value" style="color:{color};">{score:.0%}</div>
+                    <div class="score-of">probabilité de remboursement</div>
                 </div>
-                <div class="score-tag" style="background:{tag_bg}; color:{color};">{tag_text}</div>
-                <div class="score-sub">Probabilité estimée de remboursement réussi</div>
+                <div class="score-bar-bg"><div class="score-bar-fill" style="width:{score*100:.0f}%; background:{color};"></div></div>
+                <span class="score-tag" style="color:{color};">{tag_text}</span>
+                <div class="score-caption">Estimation produite par le modèle Random Forest entraîné localement.</div>
             </div>
             """,
             unsafe_allow_html=True,
@@ -370,7 +323,7 @@ with col_result:
             f"""
             <div class="factor">
                 <div class="factor-top">
-                    <span class="factor-name">{FACTOR_ICONS.get(name, "•")} {name}</span>
+                    <span class="factor-name">{name}</span>
                     <span class="factor-pct">{weight:.0%}</span>
                 </div>
                 <div class="factor-bar-bg"><div class="factor-bar-fill" style="width:{weight*100:.0f}%;"></div></div>
@@ -380,7 +333,7 @@ with col_result:
             for name, weight, detail in result["top_factors"]
         )
         st.markdown(
-            f'<div class="card"><h3>🔍 Facteurs déterminants</h3>{factors_html}</div>',
+            f'<div class="card"><h3>Facteurs déterminants</h3>{factors_html}</div>',
             unsafe_allow_html=True,
         )
 
@@ -388,7 +341,7 @@ with col_result:
         st.markdown(
             f"""
             <div class="card">
-                <h3>💡 Recommandation</h3>
+                <h3>Recommandation</h3>
                 <div class="reco-box">{reco_html}</div>
             </div>
             """,
@@ -397,7 +350,7 @@ with col_result:
 
 st.markdown(
     """
-    <div class="bn-footer">
+    <div class="legal-footer">
         CreditRisk Score — outil interne de démonstration, modèle entraîné sur données 100% synthétiques.<br>
         Ne constitue pas une décision de crédit. Toute décision réelle doit faire l'objet d'une validation
         par un conseiller habilité, conformément aux obligations réglementaires en vigueur.
